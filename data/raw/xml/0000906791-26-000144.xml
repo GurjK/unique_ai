@@ -1,0 +1,177 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002141946</cik>
+        <entityName>commit</entityName>
+        <issuerAddress>
+            <street1>25, RUE DU 4 SEPTEMBRE</street1>
+            <city>PARIS</city>
+            <stateOrCountry>I0</stateOrCountry>
+            <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+            <zipCode>75002</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>415-602-4439</issuerPhoneNumber>
+        <jurisdictionOfInc>FRANCE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2026</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>n/a</firstName>
+                <lastName>Commit GP</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>25, RUE DU 4 SEPTEMBRE</street1>
+                <city>PARIS</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75002</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>n/a</firstName>
+                <lastName>RRW SAS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>25, RUE DU 4 SEPTEMBRE</street1>
+                <city>PARIS</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75002</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Management Company of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Alfred</firstName>
+                <lastName>Vericel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>25, RUE DU 4 SEPTEMBRE</street1>
+                <city>PARIS</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75002</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>President of the Management Company</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Olivier</firstName>
+                <lastName>Huez</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>25, RUE DU 4 SEPTEMBRE</street1>
+                <city>PARIS</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75002</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Managing Director of the Management Company</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0000906791-26-000130</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2026-06-15</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>34433</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>57500000</totalOfferingAmount>
+            <totalAmountSold>19287100</totalAmountSold>
+            <totalRemaining>38212900</totalRemaining>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>16</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>commit</issuerName>
+                <signatureName>/s/ Olivier Huez</signatureName>
+                <nameOfSigner>Olivier Huez</nameOfSigner>
+                <signatureTitle>Managing Director</signatureTitle>
+                <signatureDate>2026-07-27</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

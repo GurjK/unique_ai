@@ -1,0 +1,286 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002147865</cik>
+        <entityName>Atlas Carlsbad Village Class A, LLC</entityName>
+        <issuerAddress>
+            <street1>3411 RICHMOND AVENUE, SUITE 500</street1>
+            <city>HOUSTON</city>
+            <stateOrCountry>TX</stateOrCountry>
+            <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+            <zipCode>77046</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>832-209-1200</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Brian</firstName>
+                <lastName>Dinerstein</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>3411 Richmond Ave Ste 500</street1>
+                <city>Houston</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>77046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>John</firstName>
+                <lastName>Caltagirone</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>3411 Richmond Ave Ste 500</street1>
+                <city>Houston</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>77046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jack</firstName>
+                <lastName>Dinerstein</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>3411 Richmond Ave Ste 500</street1>
+                <city>Houston</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>77046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Bradley</firstName>
+                <lastName>Dinerstein</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>3411 Richmond Ave Ste 500</street1>
+                <city>Houston</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>77046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Vincent</firstName>
+                <lastName>Caltagirone</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>3411 Richmond Ave Ste 500</street1>
+                <city>Houston</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>77046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Commercial</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2026-11-03</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Josh Rebholz</recipientName>
+                <recipientCRDNumber>7996775</recipientCRDNumber>
+                <associatedBDName>Foreside Fund Services, LLC</associatedBDName>
+                <associatedBDCRDNumber>46106</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2121 Avenue of the Stars</street1>
+                    <street2>#800</street2>
+                    <city>Los Angeles</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>90067</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>IN</state>
+                    <description>INDIANA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>MT</state>
+                    <description>MONTANA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>AL</state>
+                    <description>ALABAMA</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Scott Wandzilak</recipientName>
+                <recipientCRDNumber>7997200</recipientCRDNumber>
+                <associatedBDName>Foreside Fund Services, LLC</associatedBDName>
+                <associatedBDCRDNumber>46106</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2121 Avenue of the Stars</street1>
+                    <street2>#800</street2>
+                    <city>Los Angeles</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>90067</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>NV</state>
+                    <description>NEVADA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>NE</state>
+                    <description>NEBRASKA</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>2200000</totalOfferingAmount>
+            <totalAmountSold>2200000</totalAmountSold>
+            <totalRemaining>0</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>13</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>12000</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Atlas Carlsbad Village Class A, LLC</issuerName>
+                <signatureName>/s/ Kirstyn Kaipust</signatureName>
+                <nameOfSigner>Kirstyn Kaipust</nameOfSigner>
+                <signatureTitle>General Counsel</signatureTitle>
+                <signatureDate>2026-11-20</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

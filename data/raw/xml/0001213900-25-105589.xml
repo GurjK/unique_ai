@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001563196</cik>
+        <entityName>Palmer Square Opportunistic Credit Fund U.S. LLC</entityName>
+        <issuerAddress>
+            <street1>1900 SHAWNEE MISSION PARKWAY</street1>
+            <street2>SUITE 315</street2>
+            <city>MISSION WOODS</city>
+            <stateOrCountry>KS</stateOrCountry>
+            <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+            <zipCode>66205</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>816-994-3200</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <previousName>Palmer Square Opportunistic Credit Fund LLC</previousName>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Palmer Square Capital Advisors LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1900 Shawnee Mission Parkway</street1>
+                <street2>Suite 315</street2>
+                <city>Mission Woods</city>
+                <stateOrCountry>KS</stateOrCountry>
+                <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+                <zipCode>66205</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Managing Member of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Palmer Square Capital Management LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1900 Shawnee Mission Parkway</street1>
+                <street2>Suite 315</street2>
+                <city>Mission Woods</city>
+                <stateOrCountry>KS</stateOrCountry>
+                <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+                <zipCode>66205</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Investment Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <middleName>D.</middleName>
+                <lastName>Long</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1900 Shawnee Mission Parkway</street1>
+                <street2>Suite 315</street2>
+                <city>Mission Woods</city>
+                <stateOrCountry>KS</stateOrCountry>
+                <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+                <zipCode>66205</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>President of the Managing Member</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0000950123-24-010275</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2012-11-15</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>250000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>815572128</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>744</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Palmer Square Opportunistic Credit Fund U.S. LLC</issuerName>
+                <signatureName>/s/ Scott A. Betz</signatureName>
+                <nameOfSigner>Scott A. Betz</nameOfSigner>
+                <signatureTitle>Authorized Signor of the Managing Member</signatureTitle>
+                <signatureDate>2025-11-04</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

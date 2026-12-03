@@ -1,0 +1,261 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002067122</cik>
+        <entityName>Arctos Keystone Partners Fund I-B, LP</entityName>
+        <issuerAddress>
+            <street1>C/O KOHLBERG KRAVIS ROBERTS &amp; CO. L.P.</street1>
+            <street2>30 HUDSON YARDS, SUITE 7500</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10001</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(972) 918-3800</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>IAN</firstName>
+                <middleName>H.</middleName>
+                <lastName>CHARLES</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>C/O KOHLBERG KRAVIS ROBERTS &amp; CO. L.P.</street1>
+                <street2>30 HUDSON YARDS, SUITE 7500</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001617282-25-000002</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-06-27</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>EVERCORE GROUP L.L.C.</recipientName>
+                <recipientCRDNumber>42405</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>555 EAST 52ND STREET</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10055</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>PR</state>
+                    <description>PUERTO RICO</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>SC</state>
+                    <description>SOUTH CAROLINA</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                    <state>WV</state>
+                    <description>WEST VIRGINIA</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>IN</state>
+                    <description>INDIANA</description>
+                    <state>MT</state>
+                    <description>MONTANA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>AK</state>
+                    <description>ALASKA</description>
+                    <state>AL</state>
+                    <description>ALABAMA</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>KY</state>
+                    <description>KENTUCKY</description>
+                    <state>AR</state>
+                    <description>ARKANSAS</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>LA</state>
+                    <description>LOUISIANA</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>RI</state>
+                    <description>RHODE ISLAND</description>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>NH</state>
+                    <description>NEW HAMPSHIRE</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>DC</state>
+                    <description>DISTRICT OF COLUMBIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>CITI PRIVATE ALTERNATIVES, LLC</recipientName>
+                <recipientCRDNumber>153777</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>388 GREENWICH STREET, 29TH FLOOR</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10013</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>J.P. MORGAN SECURITIES LLC</recipientName>
+                <recipientCRDNumber>79</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>383 MADISON AVENUE</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10179</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>3020472000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>The Total Amount Sold is aggregated between the Issuer and its related parallel funds and includes commitments by the Issuer's general partner.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>2</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The general partner is entitled to a carried interest. The investment manager is entitled to a management fee. The carried interest and management fee are fully discussed in the Issuer's confidential offering materials.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Arctos Keystone Partners Fund I-B, LP</issuerName>
+                <signatureName>/S/ MICHAEL BELSLEY</signatureName>
+                <nameOfSigner>MICHAEL BELSLEY</nameOfSigner>
+                <signatureTitle>PARTNER OF THE GP OF THE GP OF THE ISSUER</signatureTitle>
+                <signatureDate>2026-06-22</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

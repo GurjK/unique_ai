@@ -1,0 +1,515 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001933577</cik>
+        <entityName>KKR Diversified Core Infrastructure Master Fund (B) SCSp</entityName>
+        <issuerAddress>
+            <street1>KOHLBERG KRAVIS ROBERTS &amp; CO. L.P.</street1>
+            <street2>30 HUDSON YARDS, SUITE 7500</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10001</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(212) 750-8300</issuerPhoneNumber>
+        <jurisdictionOfInc>LUXEMBOURG</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2022</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>n/a</firstName>
+                <lastName>KKR Associates Diversified Core Infrastructure SCSp</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the Issuer (the &quot;GP&quot;)</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>n/a</firstName>
+                <lastName>KKR Diversified Core Infrastructure S.a.r.l.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <lastName>Lee</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jason</firstName>
+                <lastName>Carss</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Megan</firstName>
+                <lastName>Gaul</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jennifer</firstName>
+                <lastName>McGroarty</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Mary</firstName>
+                <lastName>Shaw</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Philip</firstName>
+                <lastName>Kim</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Raj</firstName>
+                <lastName>Agrawal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>2800 Sand Hill Road, Suite 200</street2>
+                <city>Menlo Park</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94025</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Tara</firstName>
+                <lastName>Davies</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. Partners</street1>
+                <street2>Stirling Square, 7 Carlton Gardens</street2>
+                <city>London</city>
+                <stateOrCountry>X0</stateOrCountry>
+                <stateOrCountryDescription>UNITED KINGDOM</stateOrCountryDescription>
+                <zipCode>SW1Y 5AD</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Nina</firstName>
+                <lastName>Scheid</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Avega S.a r.l.</street1>
+                <street2>2, rue Edward Steichen</street2>
+                <city>Luxembourg</city>
+                <stateOrCountry>N4</stateOrCountry>
+                <stateOrCountryDescription>LUXEMBOURG</stateOrCountryDescription>
+                <zipCode>L-2540</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Thomas</firstName>
+                <lastName>Weber</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Avega S.a r.l.</street1>
+                <street2>2, rue Edward Steichen</street2>
+                <city>Luxembourg</city>
+                <stateOrCountry>N4</stateOrCountry>
+                <stateOrCountryDescription>LUXEMBOURG</stateOrCountryDescription>
+                <zipCode>L-2540</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Joanne</firstName>
+                <lastName>Casey</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Scott</firstName>
+                <lastName>Karnas</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <lastName>Longo</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Sara</firstName>
+                <lastName>Verkest</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Amy</firstName>
+                <lastName>Lesch</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <lastName>Denune</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohlberg Kravis Roberts &amp; Co. L.P.</street1>
+                <street2>30 Hudson Yards, Suite 7500</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Attorney of the General Partner of the GP of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001933577-24-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <yetToOccur>true</yetToOccur>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Channel Capital Pty Ltd</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>GPO Box 206</street1>
+                    <city>Brisbane</city>
+                    <stateOrCountry>C3</stateOrCountry>
+                    <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                    <zipCode>QLD 4001</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Eugene Investment &amp; Securities Co., Ltd</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Eugene Bldg 7th Floor</street1>
+                    <street2>24 Gukjegeumyung-ro, Yeongdeungpo-gu</street2>
+                    <city>Seoul</city>
+                    <stateOrCountry>M5</stateOrCountry>
+                    <stateOrCountryDescription>KOREA, REPUBLIC OF</stateOrCountryDescription>
+                    <zipCode>-</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Shinhan Investment Corp.</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Shinhan Investment America Inc.</associatedBDName>
+                <associatedBDCRDNumber>31977</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Shinhan Investment Tower</street1>
+                    <street2>70 Yeoui-daero Seoul</street2>
+                    <city>Seoul</city>
+                    <stateOrCountry>M5</stateOrCountry>
+                    <stateOrCountryDescription>KOREA, REPUBLIC OF</stateOrCountryDescription>
+                    <zipCode>07325</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Coda Alternatives Oy</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Lonnrotinkatu 5</street1>
+                    <city>Helsinki</city>
+                    <stateOrCountry>H9</stateOrCountry>
+                    <stateOrCountryDescription>FINLAND</stateOrCountryDescription>
+                    <zipCode>00100</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>B10 Varainhoito Oy</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Pohjoisesplanadi 33</street1>
+                    <city>Helsinki</city>
+                    <stateOrCountry>H9</stateOrCountry>
+                    <stateOrCountryDescription>FINLAND</stateOrCountryDescription>
+                    <zipCode>00100</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>11822055683</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>Total Amount Sold (includes the KKR commitment) to the Fund and its parallel funds.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>5</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>3500000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>The figure disclosed above reflects the estimated amount expected to be paid to the placement agent in respect of the offering of Limited Partnership interests of the Issuer and its parallel funds.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>KKR Diversified Core Infrastructure Master Fund (B) SCSp</issuerName>
+                <signatureName>/s/ Jason Carss</signatureName>
+                <nameOfSigner>Jason Carss</nameOfSigner>
+                <signatureTitle>Manager of the General Partner of the GP of the Issuer</signatureTitle>
+                <signatureDate>2025-06-26</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

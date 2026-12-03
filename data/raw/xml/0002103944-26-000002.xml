@@ -1,0 +1,611 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002103944</cik>
+        <entityName>PG Omaha Landmark DST</entityName>
+        <issuerAddress>
+            <street1>ONE ALLIANCE CENTER</street1>
+            <street2>3500 LENOX ROAD NE, SUITE 625</street2>
+            <city>ATLANTA</city>
+            <stateOrCountry>GA</stateOrCountry>
+            <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+            <zipCode>30326</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>404-497-4111</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Statutory Trust</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Peachtree Hotel Group II, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>One Alliance Center</street1>
+                <street2>3500 Lenox Road NE, Suite 625</street2>
+                <city>Atlanta</city>
+                <stateOrCountry>GA</stateOrCountry>
+                <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                <zipCode>30326</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Sponsor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>PG Omaha Landmark Depositor, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>One Alliance Center</street1>
+                <street2>3500 Lenox Road NE, Suite 625</street2>
+                <city>Atlanta</city>
+                <stateOrCountry>GA</stateOrCountry>
+                <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                <zipCode>30326</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Depositor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>PG Omaha Landmark Manager, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>One Alliance Center</street1>
+                <street2>3500 Lenox Road NE, Suite 625</street2>
+                <city>Atlanta</city>
+                <stateOrCountry>GA</stateOrCountry>
+                <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                <zipCode>30326</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Administrative Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002103944-26-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2026-01-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Peachtree PC Investors LLC</recipientName>
+                <recipientCRDNumber>301004</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3500 Lenox Road</street1>
+                    <street2>Suite 625</street2>
+                    <city>Atlanta</city>
+                    <stateOrCountry>GA</stateOrCountry>
+                    <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                    <zipCode>30326</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>1031 Securities Inc.</recipientName>
+                <recipientCRDNumber>326590</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>25300 West 13 Mile Rd.</street1>
+                    <city>Franklin</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48025</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>McDermott Investment Services, LLC</recipientName>
+                <recipientCRDNumber>154926</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>900 Broad Avenue South</street1>
+                    <street2>Suite 2C</street2>
+                    <city>Naples</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>34102</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>NE</state>
+                    <description>NEBRASKA</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>ND</state>
+                    <description>NORTH DAKOTA</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Wealthforge Securities, LLC</recipientName>
+                <recipientCRDNumber>152550</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3015 W. Moore Street</street1>
+                    <street2>Suite 102</street2>
+                    <city>Richmond</city>
+                    <stateOrCountry>VA</stateOrCountry>
+                    <stateOrCountryDescription>VIRGINIA</stateOrCountryDescription>
+                    <zipCode>23230</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Saxony Securities, Inc.</recipientName>
+                <recipientCRDNumber>115547</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>11152 S. Towne Square</street1>
+                    <city>St. Louis</city>
+                    <stateOrCountry>MO</stateOrCountry>
+                    <stateOrCountryDescription>MISSOURI</stateOrCountryDescription>
+                    <zipCode>63123</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Aurora Securities</recipientName>
+                <recipientCRDNumber>46147</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2565 West Maple</street1>
+                    <city>Troy</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48084</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Stax Capital</recipientName>
+                <recipientCRDNumber>300607</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2262 Carmel Valley Road</street1>
+                    <street2>Suite G</street2>
+                    <city>Del Mar</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92014</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DAI Securities, LLC</recipientName>
+                <recipientCRDNumber>36673</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2800 Century Parkway NE</street1>
+                    <street2>Suite 650</street2>
+                    <city>Atlanta</city>
+                    <stateOrCountry>GA</stateOrCountry>
+                    <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                    <zipCode>30345</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>IN</state>
+                    <description>INDIANA</description>
+                    <state>LA</state>
+                    <description>LOUISIANA</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NH</state>
+                    <description>NEW HAMPSHIRE</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3909 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>ND</state>
+                    <description>NORTH DAKOTA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Realta Equities, Inc.</recipientName>
+                <recipientCRDNumber>23769</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1201 N. Orange Street</street1>
+                    <street2>Suite 729</street2>
+                    <city>Wilmington</city>
+                    <stateOrCountry>DE</stateOrCountry>
+                    <stateOrCountryDescription>DELAWARE</stateOrCountryDescription>
+                    <zipCode>19801</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>IA</state>
+                    <description>IOWA</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Great Point Capital LLC</recipientName>
+                <recipientCRDNumber>114203</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>200 West Jackson Blvd.</street1>
+                    <street2>Suite 1000</street2>
+                    <city>Chicago</city>
+                    <stateOrCountry>IL</stateOrCountry>
+                    <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                    <zipCode>60606</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>ID</state>
+                    <description>IDAHO</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Emerson Equity LLC</recipientName>
+                <recipientCRDNumber>130032</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>155 Bovet Road</street1>
+                    <street2>Suite 725</street2>
+                    <city>San Mateo</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>94402</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DFPG Investments, LLC</recipientName>
+                <recipientCRDNumber>155576</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>9017 S. Riverside Drive</street1>
+                    <street2>Suite 210</street2>
+                    <city>Sandy</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84070</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>SC</state>
+                    <description>SOUTH CAROLINA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>RCX Capital Group, LLC</recipientName>
+                <recipientCRDNumber>114290</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2002 Timberloch Place</street1>
+                    <street2>Suite 200</street2>
+                    <city>The Woodlands</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>77380</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Arkadios Capital</recipientName>
+                <recipientCRDNumber>282710</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2827 Peachtree Rd. NE</street1>
+                    <street2>Suite 510</street2>
+                    <city>Atlanta</city>
+                    <stateOrCountry>GA</stateOrCountry>
+                    <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                    <zipCode>30305</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Peak Brokerage Services, LLC</recipientName>
+                <recipientCRDNumber>157045</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1070 East Indiantown Road</street1>
+                    <street2>Suite 208-210</street2>
+                    <city>Jupiter</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33477</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Cambridge Investment Research, Inc.</recipientName>
+                <recipientCRDNumber>39543</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1776 Pleasant Plain Road</street1>
+                    <city>Fairfield</city>
+                    <stateOrCountry>IA</stateOrCountry>
+                    <stateOrCountryDescription>IOWA</stateOrCountryDescription>
+                    <zipCode>52556</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Independent Financial Group, LLC</recipientName>
+                <recipientCRDNumber>7717</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>12671 High Bluff Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>San Diego</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92130</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Capulent LLC</recipientName>
+                <recipientCRDNumber>155155</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3200 E. Camelback Rd.</street1>
+                    <street2>Suite 130</street2>
+                    <city>Phoenix</city>
+                    <stateOrCountry>AZ</stateOrCountry>
+                    <stateOrCountryDescription>ARIZONA</stateOrCountryDescription>
+                    <zipCode>85018</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Realized Financial, Inc.</recipientName>
+                <recipientCRDNumber>22333</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>27556871</totalOfferingAmount>
+            <totalAmountSold>27556871</totalAmountSold>
+            <totalRemaining>0</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>75</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>1664968</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>1946853</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Estimate of certain fees and expenses, including Acquisition Fee, Managing Broker-Dealer Fee, Organization and Offering Expenses, Due Diligence Allowance and Depositor Bridge Capital Costs that may accrue to one or more related persons.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>PG Omaha Landmark DST</issuerName>
+                <signatureName>Kevin Cadin</signatureName>
+                <nameOfSigner>Kevin Cadin</nameOfSigner>
+                <signatureTitle>General Counsel of PG Omaha Landmark DST</signatureTitle>
+                <signatureDate>2026-03-27</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

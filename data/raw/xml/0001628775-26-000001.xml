@@ -1,0 +1,465 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001628775</cik>
+        <entityName>PIMCO Global Inflation Linked Bond Fund Ltd.</entityName>
+        <issuerAddress>
+            <street1>650 NEWPORT CENTER DRIVE</street1>
+            <city>NEWPORT BEACH</city>
+            <stateOrCountry>CA</stateOrCountry>
+            <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+            <zipCode>92660</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>949-720-6000</issuerPhoneNumber>
+        <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>CAYMAN ISLANDS EXEMPTED COMPANY</entityTypeOtherDesc>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>PACIFIC INVESTMENT MANAGEMENT COMPANY LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>INVESTMENT MANAGER OF THE ISSUER (&quot;INVESTMENT MANAGER&quot;)</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>GREGORY</firstName>
+                <middleName>WESTON</middleName>
+                <lastName>HALL</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>DANIEL</firstName>
+                <middleName>JOHN</middleName>
+                <lastName>IVASCYN</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>JOHN</firstName>
+                <middleName>JEFFREY</middleName>
+                <lastName>KIRKOWSKI</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>KIMBERLEY</firstName>
+                <middleName>GRACE</middleName>
+                <lastName>KORINKE</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>JASON</firstName>
+                <middleName>WILLIAM</middleName>
+                <lastName>MANDINACH</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MOHIT</firstName>
+                <lastName>MITTAL</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>ALFRED</firstName>
+                <middleName>TAKETO</middleName>
+                <lastName>MURATA</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>JULIE</firstName>
+                <lastName>O'HARA</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>WINDWARD 3, REGATTA OFFICE PARK</street1>
+                <street2>PO BOX 30872, WEST BAY ROAD</street2>
+                <city>GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1204</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF THE ISSUER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>EMMANUEL</firstName>
+                <lastName>ROMAN</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MARC</firstName>
+                <middleName>PETER</middleName>
+                <lastName>SEIDNER</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>ROBIN</firstName>
+                <middleName>CHRISTINE</middleName>
+                <lastName>SHANAHAN</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>JASON</firstName>
+                <middleName>ROBERT</middleName>
+                <lastName>STEINER</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>PETER</firstName>
+                <middleName>G.</middleName>
+                <lastName>STRELOW</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>SUNG-HEE</firstName>
+                <lastName>SUH</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>QI</firstName>
+                <lastName>WANG</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>CANDICE</firstName>
+                <middleName>STACK</middleName>
+                <lastName>WHITTEN</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MICHELLE</firstName>
+                <lastName>WILSON-CLARKE</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>WINDWARD 3, REGATTA OFFICE PARK</street1>
+                <street2>PO BOX 30872, WEST BAY ROAD</street2>
+                <city>GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1204</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF THE ISSUER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>NADIA</firstName>
+                <lastName>ZAKIR</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>650 NEWPORT CENTER DRIVE</street1>
+                <city>NEWPORT BEACH</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>92660</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>EXECUTIVE OFFICER OF THE INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001628775-24-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2014-12-17</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>PIMCO INVESTMENTS LLC</recipientName>
+                <recipientCRDNumber>154957</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1633 BROADWAY, 45TH FLOOR</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>1703690000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>30</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>OFFERS AND SALES OF THE FUND WILL BE MADE BY AND THROUGH PIMCO INVESTMENTS LLC. HOWEVER, PIMCO INVESTMENTS LLC WILL NOT RECEIVE ANY SALES COMMISSIONS FOR ITS SERVICES.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>PIMCO Global Inflation Linked Bond Fund Ltd.</issuerName>
+                <signatureName>GEORGI POPOV</signatureName>
+                <nameOfSigner>GEORGI POPOV</nameOfSigner>
+                <signatureTitle>SENIOR VICE PRESIDENT OF THE INVESTMENT MANAGER</signatureTitle>
+                <signatureDate>2026-05-22</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

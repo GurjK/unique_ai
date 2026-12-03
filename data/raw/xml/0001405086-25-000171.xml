@@ -1,0 +1,270 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001538637</cik>
+        <entityName>BASSWOOD FINANCIAL LONG ONLY FUND, L.P.</entityName>
+        <issuerAddress>
+            <street1>645 MADISON AVENUE, 10TH FL.</street1>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10022</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>212-521-9500</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <edgarPreviousNameList>
+            <previousName>BASSWOOD FINANCIAL ENHANCED FUND, L.P.</previousName>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0001888091</cik>
+            <entityName>Basswood Financial Long Only Fund, Ltd.</entityName>
+            <issuerAddress>
+                <street1>OGIER GLOBAL (CAYMAN) LIMITED</street1>
+                <street2>89 NEXUS WAY, 4TH FLOOR</street2>
+                <city>CAMANA BAY</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-9009</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>212-521-9500</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Corporation</entityType>
+            <yearOfInc>
+                <overFiveYears>true</overFiveYears>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MATTHEW</firstName>
+                <lastName>LINDENBAUM</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>645 MADISON AVENUE</street1>
+                <street2>10TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10022</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>1) MANAGING MEMBER OF BASSWOOD PARTNERS, L.L.C., THE GENERAL PARTNER OF BASSWOOD FINANCIAL LONG ONLY FUND, L.P.; AND 2) DIRECTOR OF BASSWOOD FINANCIAL LONG ONLY FUND, LTD.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>BENNETT</firstName>
+                <lastName>LINDENBAUM</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>645 MADISON AVENUE</street1>
+                <street2>10TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10022</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MANAGING MEMBER OF BASSWOOD PARTNERS, L.L.C., THE GENERAL PARTNER OF BASSWOOD FINANCIAL LONG ONLY FUND, L.P.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>SAMIT</firstName>
+                <lastName>MARC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>645 MADISON AVENUE</street1>
+                <street2>10TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10022</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>1) MEMBER OF BASSWOOD PARTNERS, L.L.C., THE GENERAL PARTNER OF BASSWOOD FINANCIAL LONG ONLY FUND, L.P.; AND 2) DIRECTOR OF BASSWOOD FINANCIAL LONG ONLY FUND, LTD.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>BASSWOOD PARTNERS, L.L.C.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>645 MADISON AVENUE</street1>
+                <street2>10TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10022</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>GENERAL PARTNER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>n/a</firstName>
+                <middleName>Management</middleName>
+                <lastName>BASSWOOD CAPITAL MANAGEMENT, L.L.C.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>645 MADISON AVENUE</street1>
+                <street2>10TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10022</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>ANGILYNN</firstName>
+                <lastName>BARAUD</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>OGIER GLOBAL (CAYMAN) LIMITED</street1>
+                <street2>89 NEXUS WAY, 4TH FLOOR</street2>
+                <city>CAMANA BAY, GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-9009</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF BASSWOOD FINANCIAL LONG ONLY FUND LTD.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>KARL</firstName>
+                <lastName>O'REILLY</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>OGIER GLOBAL (CAYMAN) LIMITED</street1>
+                <street2>89 NEXUS WAY, 4TH FLOOR</street2>
+                <city>CAMANA BAY, GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-9009</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF BASSWOOD FINANCIAL LONG ONLY FUND LTD.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001405086-24-000247</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2012-02-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>43300450</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>39</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>BASSWOOD FINANCIAL LONG ONLY FUND, L.P.</issuerName>
+                <signatureName>/s/Marc Samit</signatureName>
+                <nameOfSigner>Marc Samit</nameOfSigner>
+                <signatureTitle>Mng Mbr of Basswood Partners, L.L.C., the GP</signatureTitle>
+                <signatureDate>2025-07-01</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Basswood Financial Long Only Fund, Ltd.</issuerName>
+                <signatureName>/s/Marc Samit</signatureName>
+                <nameOfSigner>Marc Samit</nameOfSigner>
+                <signatureTitle>Director of Basswood Financial Long Only Fund, Ltd.</signatureTitle>
+                <signatureDate>2025-07-01</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

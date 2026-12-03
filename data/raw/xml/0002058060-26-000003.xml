@@ -1,0 +1,238 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002058060</cik>
+        <entityName>Novacap International Financial Services II, L.P.</entityName>
+        <issuerAddress>
+            <street1>700-3400 DE L'ECLIPSE STREET</street1>
+            <city>BROSSARD</city>
+            <stateOrCountry>A8</stateOrCountry>
+            <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+            <zipCode>J4Z 0P3</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>514-781-8061</issuerPhoneNumber>
+        <jurisdictionOfInc>QUEBEC, CANADA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Novacap Management Financial Services Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Marcel</firstName>
+                <lastName>Larochelle</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director, President, Managing Partner, Financial Services of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Rajiv</firstName>
+                <lastName>Bahl</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Stephane</firstName>
+                <lastName>Blanchet</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director, Chief Financial Officer and Treasurer of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Pascal</firstName>
+                <lastName>Tremblay</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director and Chief Executive Officer of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Bruno</firstName>
+                <lastName>Duguay</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>700-3400 DE L'ECLIPSE STREET</street1>
+                <city>BROSSARD</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>J4Z 0P3</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director, Chief Legal Officer and Secretary of the General Partner of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002058060-25-000002</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-03-13</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+            <isOtherType>true</isOtherType>
+            <descriptionOfOtherType>limited Partnership Interests</descriptionOfOtherType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>UBS Securities LLC</recipientName>
+                <recipientCRDNumber>7654</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1285 Avenue of the Americas</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>29750000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>5</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>71250</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>Additional commissions may be incurred in the future</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Novacap International Financial Services II, L.P.</issuerName>
+                <signatureName>Josiane Turcotte</signatureName>
+                <nameOfSigner>Josiane Turcotte</nameOfSigner>
+                <signatureTitle>Managing Director of the General Partner of the Issuer</signatureTitle>
+                <signatureDate>2026-06-05</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

@@ -1,0 +1,234 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002044687</cik>
+        <entityName>KATE GLOBAL MASTER FUND LP</entityName>
+        <issuerAddress>
+            <street1>C/O WALKERS CORPORATE LIMITED</street1>
+            <street2>190 ELGIN AVENUE</street2>
+            <city>GRAND CAYMAN</city>
+            <stateOrCountry>E9</stateOrCountry>
+            <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+            <zipCode>KY1-9008</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>203-362-7198</issuerPhoneNumber>
+        <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002044619</cik>
+            <entityName>KATE GLOBAL LP</entityName>
+            <issuerAddress>
+                <street1>10 WRIGHT STREET</street1>
+                <street2>FLOOR 2</street2>
+                <city>WESTPORT</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06880</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>203-362-7198</issuerPhoneNumber>
+            <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2023</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002044688</cik>
+            <entityName>KATE GLOBAL OFFSHORE FUND LP</entityName>
+            <issuerAddress>
+                <street1>C/O WALKERS CORPORATE LIMITED</street1>
+                <street2>190 ELGIN AVENUE</street2>
+                <city>GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-9008</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>203-362-7198</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2024</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>PAUL</firstName>
+                <lastName>PODOLSKY</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10 WRIGHT STREET</street1>
+                <street2>FLOOR 2</street2>
+                <city>WESTPORT</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06880</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MNG MBR OF THE ISSUERS' GENERAL PARTNER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>KATE GLOBAL INVESTOR LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10 WRIGHT STREET</street1>
+                <street2>FLOOR 2</street2>
+                <city>WESTPORT</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06880</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>THE ISSUERS' GENERAL PARTNER</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>KATE CAPITAL LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10 WRIGHT STREET</street1>
+                <street2>FLOOR 2</street2>
+                <city>WESTPORT</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06880</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>THE ISSUERS' INVESTMENT MANAGER</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001405086-24-000304</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2024-11-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>42900010</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>9</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>KATE GLOBAL MASTER FUND LP</issuerName>
+                <signatureName>/s/Paul Podolsky</signatureName>
+                <nameOfSigner>PAUL PODOLSKY</nameOfSigner>
+                <signatureTitle>MNG MBR OF THE ISSUERS' GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-11-14</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>KATE GLOBAL LP</issuerName>
+                <signatureName>/s/Paul Podolsky</signatureName>
+                <nameOfSigner>PAUL PODOLSKY</nameOfSigner>
+                <signatureTitle>MNG MBR OF THE ISSUERS' GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-11-14</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>KATE GLOBAL OFFSHORE FUND LP</issuerName>
+                <signatureName>/s/Paul Podolsky</signatureName>
+                <nameOfSigner>PAUL PODOLSKY</nameOfSigner>
+                <signatureTitle>MNG MBR OF THE ISSUERS' GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-11-14</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

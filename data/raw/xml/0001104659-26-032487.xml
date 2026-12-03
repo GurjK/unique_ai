@@ -1,0 +1,234 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001827788</cik>
+        <entityName>Social Capital Fund</entityName>
+        <issuerAddress>
+            <street1>333 SMITH STREET</street1>
+            <city>PROVIDENCE</city>
+            <stateOrCountry>RI</stateOrCountry>
+            <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+            <zipCode>02908</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(866) 584-3651</issuerPhoneNumber>
+        <jurisdictionOfInc>RHODE ISLAND</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>--</firstName>
+                <lastName>The Capital Good Fund</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Andrew</firstName>
+                <lastName>Posner</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Aisha</firstName>
+                <lastName>Bussey</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Arthur</firstName>
+                <lastName>Gabinet</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Elisabeth</firstName>
+                <lastName>Harris</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Social Capital Fund</street1>
+                <street2>333 Smith Street</street2>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Elizabeth</firstName>
+                <lastName>Kimzey</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Social Capital Fund</street1>
+                <street2>333 Smith Street</street2>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <lastName>Werksman</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Maggie</firstName>
+                <lastName>Sandoval</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Smith Street</street1>
+                <city>Providence</city>
+                <stateOrCountry>RI</stateOrCountry>
+                <stateOrCountryDescription>RHODE ISLAND</stateOrCountryDescription>
+                <zipCode>02908</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001104659-25-027279</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2020-10-05</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isDebtType>true</isDebtType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>5000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>10000000</totalOfferingAmount>
+            <totalAmountSold>6830000</totalAmountSold>
+            <totalRemaining>3170000</totalRemaining>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>87</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Substantially all of the offering proceeds will be donated by the Issuer to Capital Good Fund, which is a Promoter.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Social Capital Fund</issuerName>
+                <signatureName>/s/ Andrew Posner</signatureName>
+                <nameOfSigner>Andrew Posner</nameOfSigner>
+                <signatureTitle>Chief Executive Officer</signatureTitle>
+                <signatureDate>2026-03-19</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

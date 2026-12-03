@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002131658</cik>
+        <entityName>Nimbus Fund Holdings Limited Partnership</entityName>
+        <issuerAddress>
+            <street1>AZTEC GROUP HOUSE, IFC6</street1>
+            <street2>THE ESPLANADE</street2>
+            <city>ST. HELIER</city>
+            <stateOrCountry>Y9</stateOrCountry>
+            <stateOrCountryDescription>JERSEY</stateOrCountryDescription>
+            <zipCode>JE4 0QH</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>44 1534 833000</issuerPhoneNumber>
+        <jurisdictionOfInc>JERSEY</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2026</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Mathew</firstName>
+                <lastName>Hague</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>AZTEC GROUP HOUSE, IFC6</street1>
+                <street2>THE ESPLANADE</street2>
+                <city>ST. HELIER</city>
+                <stateOrCountry>Y9</stateOrCountry>
+                <stateOrCountryDescription>JERSEY</stateOrCountryDescription>
+                <zipCode>JE4 0QH</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Nimbus Fund Holdings GP Limited</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>AZTEC GROUP HOUSE, IFC6</street1>
+                <street2>THE ESPLANADE</street2>
+                <city>ST. HELIER</city>
+                <stateOrCountry>Y9</stateOrCountry>
+                <stateOrCountryDescription>JERSEY</stateOrCountryDescription>
+                <zipCode>JE4 0QH</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Stirling Square Capital Partners Management Limited</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>AZTEC GROUP HOUSE, IFC6</street1>
+                <street2>THE ESPLANADE</street2>
+                <city>ST. HELIER</city>
+                <stateOrCountry>Y9</stateOrCountry>
+                <stateOrCountryDescription>JERSEY</stateOrCountryDescription>
+                <zipCode>JE4 0QHJE4</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Danile</firstName>
+                <lastName>Coyne</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>AZTEC GROUP HOUSE, IFC6</street1>
+                <street2>THE ESPLANADE</street2>
+                <city>ST. HELIER</city>
+                <stateOrCountry>Y9</stateOrCountry>
+                <stateOrCountryDescription>JERSEY</stateOrCountryDescription>
+                <zipCode>JE4 0QHJE4</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <yetToOccur>true</yetToOccur>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>0</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>0</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Nimbus Fund Holdings Limited Partnership</issuerName>
+                <signatureName>/s/ Mathew Hague</signatureName>
+                <nameOfSigner>Mathew Hague</nameOfSigner>
+                <signatureTitle>Director</signatureTitle>
+                <signatureDate>2026-05-22</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

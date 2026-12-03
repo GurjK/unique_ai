@@ -1,0 +1,69 @@
+[
+  {
+    "entity_id": "4045c4c0971e93ee030d",
+    "issuer_name": "1406681 B.C. Ltd.",
+    "normalized_name": "1406681 b c ltd",
+    "jurisdiction_of_inc": "BRITISH COLUMBIA, CANADA",
+    "issuer_ciks": [
+      "0002117781"
+    ],
+    "filing_count": 1,
+    "match_status": "no_candidate",
+    "candidate_records": []
+  },
+  {
+    "entity_id": "eb6c1edf9e1e6e16547c",
+    "issuer_name": "17Capital Credit Partners Fund 2 Investors Feeder SCSp",
+    "normalized_name": "17capital credit partners fund 2 investors feeder scsp",
+    "jurisdiction_of_inc": "LUXEMBOURG",
+    "issuer_ciks": [
+      "0002009032"
+    ],
+    "filing_count": 1,
+    "match_status": "direct_name_exact",
+    "candidate_records": [
+      {
+        "lei": "213800KRFIG2BN1WPD82",
+        "match_method": "direct_name_exact",
+        "gleif_legal_name": "17Capital Credit Partners Fund 2 Investors Feeder SCSp",
+        "gleif_jurisdiction": "LU"
+      }
+    ]
+  },
+  {
+    "entity_id": "a22562b9f43f14960e0d",
+    "issuer_name": "1847 Anchor SPV 2, LLC",
+    "normalized_name": "1847 anchor spv 2 llc",
+    "jurisdiction_of_inc": "MICHIGAN",
+    "issuer_ciks": [
+      "0002127905"
+    ],
+    "filing_count": 1,
+    "match_status": "no_candidate",
+    "candidate_records": []
+  },
+  {
+    "entity_id": "3daf137f5226c08643f0",
+    "issuer_name": "2 Mile DK SPV LLC",
+    "normalized_name": "2 mile dk spv llc",
+    "jurisdiction_of_inc": "DELAWARE",
+    "issuer_ciks": [
+      "0002150591"
+    ],
+    "filing_count": 1,
+    "match_status": "no_candidate",
+    "candidate_records": []
+  },
+  {
+    "entity_id": "69fdcd2c6b07061fa7b2",
+    "issuer_name": "214 Arroyo TH, LLC",
+    "normalized_name": "214 arroyo th llc",
+    "jurisdiction_of_inc": "TEXAS",
+    "issuer_ciks": [
+      "0002094663"
+    ],
+    "filing_count": 1,
+    "match_status": "no_candidate",
+    "candidate_records": []
+  }
+]

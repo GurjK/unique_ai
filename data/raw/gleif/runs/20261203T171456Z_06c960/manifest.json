@@ -1,0 +1,24 @@
+{
+  "api_rate_limit_target_per_minute": 40,
+  "completed_at_utc": "2026-12-03T17:14:58.152995+00:00",
+  "entities_with_direct_matches": 0,
+  "entities_with_fuzzy_candidates": 0,
+  "entity_count": 1,
+  "full_records_saved": 0,
+  "input_path": "C:\\Users\\Gurjivan\\PycharmProjects\\unique_ai\\data\\processed\\filings_clean.parquet",
+  "output_path": "C:\\Users\\Gurjivan\\PycharmProjects\\unique_ai\\data\\outputs\\raw\\gleif\\runs\\20261203T171456Z_06c960",
+  "refresh_cache": false,
+  "run_id": "20261203T171456Z_06c960",
+  "skipped_blank_names": 0,
+  "started_at_utc": "2026-12-03T17:14:56.341907+00:00",
+  "statistics": {
+    "cache_hits": 0,
+    "exact_batches": 1,
+    "fuzzy_queries": 1,
+    "network_requests": 2,
+    "record_batches": 0,
+    "responses_written": 2
+  },
+  "status": "completed",
+  "unique_candidate_leis": 0
+}

@@ -1,0 +1,717 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002074085</cik>
+        <entityName>Griffin Capital (Heritage - Gonzales, LA) DST</entityName>
+        <issuerAddress>
+            <street1>GRIFFIN CAPITAL PLAZA</street1>
+            <street2>266 KANSAS STREET</street2>
+            <city>EL SEGUNDO</city>
+            <stateOrCountry>CA</stateOrCountry>
+            <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+            <zipCode>90245</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(310) 469-6100</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Delaware Statutory Trust</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Kevin</firstName>
+                <middleName>A.</middleName>
+                <lastName>Shields</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Griffin Capital Plaza</street1>
+                <street2>266 Kansas Street</street2>
+                <city>El Segundo</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90245</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Co-Chief Executive Officer of the Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Griffin Capital Institutional Property Exchange, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Griffin Capital Plaza</street1>
+                <street2>266 Kansas Street</street2>
+                <city>El Segundo</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90245</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Sponsor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Griffin - Heritage - Gonzales, LA, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Griffin Capital Plaza</street1>
+                <street2>266 Kansas Street</street2>
+                <city>El Segundo</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90245</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Griffin - Heritage - Gonzales, LA Contributor, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Griffin Capital Plaza</street1>
+                <street2>266 Kansas Street</street2>
+                <city>El Segundo</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90245</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Contributor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Nick</firstName>
+                <lastName>Rosenthal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Griffin Capital Plaza</street1>
+                <street2>266 Kansas Street</street2>
+                <city>El Segundo</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90245</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Co-Chief Executive Officer of the Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.5</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002074085-26-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-06-24</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>25000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Stacey Morimoto</recipientName>
+                <recipientCRDNumber>4420782</recipientCRDNumber>
+                <associatedBDName>Stax Capital</associatedBDName>
+                <associatedBDCRDNumber>300607</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>10525 Vista Sorrento Parkway</street1>
+                    <street2>Suite 220</street2>
+                    <city>San Diego</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92121</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Greg McEwin</recipientName>
+                <recipientCRDNumber>1897192</recipientCRDNumber>
+                <associatedBDName>Great Point Capital LLC</associatedBDName>
+                <associatedBDCRDNumber>114203</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>299 South Main Street</street1>
+                    <street2>13th Floor</street2>
+                    <city>Salt Lake City</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84111</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Ivan West</recipientName>
+                <recipientCRDNumber>4921015</recipientCRDNumber>
+                <associatedBDName>American Trust Investment Services, Inc.</associatedBDName>
+                <associatedBDCRDNumber>3001</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>910 South El Camino Real</street1>
+                    <street2>#200</street2>
+                    <city>San Clemente</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92672</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Jeffrey Proeh</recipientName>
+                <recipientCRDNumber>6488833</recipientCRDNumber>
+                <associatedBDName>1031 Securities Inc.</associatedBDName>
+                <associatedBDCRDNumber>326590</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>25300 West 13 Mile Road</street1>
+                    <city>Franklin</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48025</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DFPG Investments, LLC</recipientName>
+                <recipientCRDNumber>155576</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>9017 South Riverside Drive</street1>
+                    <street2>Suite 210</street2>
+                    <city>Sandy</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84070</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>HI</state>
+                    <description>HAWAII</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Mckenna Duncan</recipientName>
+                <recipientCRDNumber>7310472</recipientCRDNumber>
+                <associatedBDName>Realized Financial, Inc.</associatedBDName>
+                <associatedBDCRDNumber>22333</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>400 W. 15th St.</street1>
+                    <street2>Suite 700</street2>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Peter Marzo</recipientName>
+                <recipientCRDNumber>4716444</recipientCRDNumber>
+                <associatedBDName>Metric Financial, LLC</associatedBDName>
+                <associatedBDCRDNumber>33324</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1180 West Peachtree Street NW</street1>
+                    <street2>Suite 1910</street2>
+                    <city>Atlanta</city>
+                    <stateOrCountry>GA</stateOrCountry>
+                    <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                    <zipCode>30309</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Roger Bowlin</recipientName>
+                <recipientCRDNumber>1905652</recipientCRDNumber>
+                <associatedBDName>Aurora Securities</associatedBDName>
+                <associatedBDCRDNumber>46147</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>650 NE Holladay Street</street1>
+                    <street2>Suite 1600</street2>
+                    <city>Portland</city>
+                    <stateOrCountry>OR</stateOrCountry>
+                    <stateOrCountryDescription>OREGON</stateOrCountryDescription>
+                    <zipCode>97232</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NV</state>
+                    <description>NEVADA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Peter Roberts</recipientName>
+                <recipientCRDNumber>6982848</recipientCRDNumber>
+                <associatedBDName>WealthForge Securities, LLC</associatedBDName>
+                <associatedBDCRDNumber>152550</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3015 West Moore Street</street1>
+                    <street2>Suite 102</street2>
+                    <city>Richmond</city>
+                    <stateOrCountry>VA</stateOrCountry>
+                    <stateOrCountryDescription>VIRGINIA</stateOrCountryDescription>
+                    <zipCode>23230</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Joseph Michaletz</recipientName>
+                <recipientCRDNumber>1327534</recipientCRDNumber>
+                <associatedBDName>DAI Securities, LLC</associatedBDName>
+                <associatedBDCRDNumber>36673</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>150 St. Andrews Court</street1>
+                    <street2>Suite 210</street2>
+                    <city>Mankato</city>
+                    <stateOrCountry>MN</stateOrCountry>
+                    <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+                    <zipCode>56001</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Michael O'Toole</recipientName>
+                <recipientCRDNumber>6336251</recipientCRDNumber>
+                <associatedBDName>DAI Securities, LLC</associatedBDName>
+                <associatedBDCRDNumber>36673</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>150 St. Andrews Court</street1>
+                    <street2>Suite 210</street2>
+                    <city>Mankato</city>
+                    <stateOrCountry>MN</stateOrCountry>
+                    <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+                    <zipCode>56001</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Independent Financial Group, LLC</recipientName>
+                <recipientCRDNumber>7717</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>12671 High Bluff Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>San Diego</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92130</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>ID</state>
+                    <description>IDAHO</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>MT</state>
+                    <description>MONTANA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>RCX Capital Group, LLC</recipientName>
+                <recipientCRDNumber>114290</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2002 Timberloch Place</street1>
+                    <street2>Suite 200</street2>
+                    <city>The Woodlands</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>77380</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brian Perkins</recipientName>
+                <recipientCRDNumber>5630932</recipientCRDNumber>
+                <associatedBDName>Emerson Equity LLC</associatedBDName>
+                <associatedBDCRDNumber>130032</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>26 West Dry Creek</street1>
+                    <street2>Suite 400</street2>
+                    <city>Littleton</city>
+                    <stateOrCountry>CO</stateOrCountry>
+                    <stateOrCountryDescription>COLORADO</stateOrCountryDescription>
+                    <zipCode>80120</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>David Hovis</recipientName>
+                <recipientCRDNumber>4202284</recipientCRDNumber>
+                <associatedBDName>Cambridge Investment Research, Inc.</associatedBDName>
+                <associatedBDCRDNumber>39543</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3660 South Geyer Road</street1>
+                    <street2>Suite 190</street2>
+                    <city>St. Louis</city>
+                    <stateOrCountry>MO</stateOrCountry>
+                    <stateOrCountryDescription>MISSOURI</stateOrCountryDescription>
+                    <zipCode>63137</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Maximilian Meadows</recipientName>
+                <recipientCRDNumber>7572899</recipientCRDNumber>
+                <associatedBDName>Cambridge Investment Research, Inc.</associatedBDName>
+                <associatedBDCRDNumber>39543</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>998 East Gannon Drive</street1>
+                    <street2>Suite 240</street2>
+                    <city>Fetus</city>
+                    <stateOrCountry>MO</stateOrCountry>
+                    <stateOrCountryDescription>MISSOURI</stateOrCountryDescription>
+                    <zipCode>63028</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Craig Lewis</recipientName>
+                <recipientCRDNumber>1852386</recipientCRDNumber>
+                <associatedBDName>DAI Securities, LLC</associatedBDName>
+                <associatedBDCRDNumber>36673</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>8658 Business Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Shreveport</city>
+                    <stateOrCountry>LA</stateOrCountry>
+                    <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                    <zipCode>71105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>LA</state>
+                    <description>LOUISIANA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3909 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Cetera Wealth Services, LLC</recipientName>
+                <recipientCRDNumber>13572</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2301 Rosecrans Avenue</street1>
+                    <street2>#5100</street2>
+                    <city>El Segundo</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>90245</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>MS</state>
+                    <description>MISSISSIPPI</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Thomas Manning</recipientName>
+                <recipientCRDNumber>4106988</recipientCRDNumber>
+                <associatedBDName>Cambridge Investment Research, Inc.</associatedBDName>
+                <associatedBDCRDNumber>39543</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1776 Pleasant Plain Road</street1>
+                    <city>Fairfield</city>
+                    <stateOrCountry>IA</stateOrCountry>
+                    <stateOrCountryDescription>IOWA</stateOrCountryDescription>
+                    <zipCode>52556</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>RI</state>
+                    <description>RHODE ISLAND</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brianna Gieselman</recipientName>
+                <recipientCRDNumber>7570195</recipientCRDNumber>
+                <associatedBDName>Realized Financial, Inc.</associatedBDName>
+                <associatedBDCRDNumber>22333</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 West 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>David Pederson</recipientName>
+                <recipientCRDNumber>5405451</recipientCRDNumber>
+                <associatedBDName>Cambridge Investment Research, Inc.</associatedBDName>
+                <associatedBDCRDNumber>39543</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>12725 SW 66th Avenue</street1>
+                    <street2>Suite 102</street2>
+                    <city>Portland</city>
+                    <stateOrCountry>OR</stateOrCountry>
+                    <stateOrCountryDescription>OREGON</stateOrCountryDescription>
+                    <zipCode>97223</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Great Point Capital LLC</recipientName>
+                <recipientCRDNumber>114203</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>200 West Jackson Boulevard</street1>
+                    <street2>Suite 1000</street2>
+                    <city>Chicago</city>
+                    <stateOrCountry>IL</stateOrCountry>
+                    <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                    <zipCode>60606</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>37129367</totalOfferingAmount>
+            <totalAmountSold>36802558</totalAmountSold>
+            <totalRemaining>326809</totalRemaining>
+            <clarificationOfResponse>Regarding Item 11, the Issuer may accept smaller investments in the Issuer's sole discretion.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>101</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>2691879</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse>Sales Commissions include estimates of the maximum amount of Selling Commissions and Dealer Fees that may be paid.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>2984257</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Item 16 is an estimate of marketing and due diligence expenses, organizational and offering expenses, and financing fees that may accrue to one or more Related Persons.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Griffin Capital (Heritage - Gonzales, LA) DST</issuerName>
+                <signatureName>/s/ Daniel Snell</signatureName>
+                <nameOfSigner>Daniel Snell</nameOfSigner>
+                <signatureTitle>Chief Financial Officer of the Manager of the Issuer</signatureTitle>
+                <signatureDate>2026-03-12</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

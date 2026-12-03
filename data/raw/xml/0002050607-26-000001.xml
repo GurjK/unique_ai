@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002050607</cik>
+        <entityName>Sealy Private Industrial Real Estate Trust</entityName>
+        <issuerAddress>
+            <street1>333 TEXAS STREET</street1>
+            <street2>SUITE 1050</street2>
+            <city>SHREVEPORT</city>
+            <stateOrCountry>LA</stateOrCountry>
+            <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+            <zipCode>71101</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>2146929600</issuerPhoneNumber>
+        <jurisdictionOfInc>MARYLAND</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Business Trust</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Scott</firstName>
+                <middleName>P.</middleName>
+                <lastName>Sealy, Sr.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Chief Executive Officer and Chairman of the Board of Trustees</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Mark</firstName>
+                <middleName>P.</middleName>
+                <lastName>Sealy</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>President and Trustee</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>James</firstName>
+                <lastName>Gilligan</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Chief Financial Officer, Treasurer and Secretary</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Marcus</firstName>
+                <middleName>E.</middleName>
+                <lastName>Bromley</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Stuart</firstName>
+                <lastName>DePina</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jay</firstName>
+                <middleName>W.</middleName>
+                <lastName>Hummel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 Texas Street</street1>
+                <street2>Suite 1050</street2>
+                <city>Shreveport</city>
+                <stateOrCountry>LA</stateOrCountry>
+                <stateOrCountryDescription>LOUISIANA</stateOrCountryDescription>
+                <zipCode>71101</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>REITS and Finance</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002050607-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-01-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Sealy Investment Securities, LLC</recipientName>
+                <recipientCRDNumber>300691</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>5910 N. Central Expressway</street1>
+                    <street2>Suite 1700</street2>
+                    <city>Dallas</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>75206</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>200000000</totalOfferingAmount>
+            <totalAmountSold>19110000</totalAmountSold>
+            <totalRemaining>180890000</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>22</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>1300000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>The amount of compensation will vary by broker dealer but will not exceed 6.5% of the price per share. Any commissions will be paid by the investor and not by the Issuer. Estimate assumes 10% of total amount is sold pursuant to such arrangements.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Sealy Private Industrial Real Estate Trust</issuerName>
+                <signatureName>/s/ Mark P. Sealy</signatureName>
+                <nameOfSigner>Mark P. Sealy</nameOfSigner>
+                <signatureTitle>President</signatureTitle>
+                <signatureDate>2026-01-08</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

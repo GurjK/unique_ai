@@ -1,0 +1,268 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002069615</cik>
+        <entityName>Incus Capital European Credit Fund V SCSp</entityName>
+        <issuerAddress>
+            <street1>PASEO DE LA CASTELLANA, 60</street1>
+            <street2>6TH FLOOR</street2>
+            <city>MADRID</city>
+            <stateOrCountry>U3</stateOrCountry>
+            <stateOrCountryDescription>SPAIN</stateOrCountryDescription>
+            <zipCode>28046</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>34 91 282 11 41</issuerPhoneNumber>
+        <jurisdictionOfInc>LUXEMBOURG</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>SOCIETE EN COMMANDITE SPECIALE (SCSP)</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002069778</cik>
+            <entityName>Incus Capital European Credit Fund V Feeder LP</entityName>
+            <issuerAddress>
+                <street1>PASEO DE LA CASTELLANA, 60</street1>
+                <street2>6TH FLOOR</street2>
+                <city>MADRID</city>
+                <stateOrCountry>U3</stateOrCountry>
+                <stateOrCountryDescription>SPAIN</stateOrCountryDescription>
+                <zipCode>28046</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>34 91 282 11 41</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Other</entityType>
+            <entityTypeOtherDesc>CAYMAN ISLANDS EXEMPTED LIMITED PARTNERSHIP</entityTypeOtherDesc>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2024</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002074077</cik>
+            <entityName>Incus Capital European Credit Fund V (Euro) Feeder LP</entityName>
+            <issuerAddress>
+                <street1>PASEO DE LA CASTELLANA, 60</street1>
+                <street2>6TH FLOOR</street2>
+                <city>MADRID</city>
+                <stateOrCountry>U3</stateOrCountry>
+                <stateOrCountryDescription>SPAIN</stateOrCountryDescription>
+                <zipCode>28046</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>34 91 282 11 41</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Other</entityType>
+            <entityTypeOtherDesc>CAYMAN ISLANDS EXEMPTED LIMITED PARTNERSHIP</entityTypeOtherDesc>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>FRANCK</firstName>
+                <lastName>WILLAIME</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11-13 BOULEVARD DE LA FOIRE</street1>
+                <city>LUXEMBOURG</city>
+                <stateOrCountry>N4</stateOrCountry>
+                <stateOrCountryDescription>LUXEMBOURG</stateOrCountryDescription>
+                <zipCode>L-1258</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>CLASS A MANAGER OF THE GENERAL PARTNER OF INCUS CAPITAL EUROPEAN CREDIT FUND V SCSP</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>PAUL</firstName>
+                <lastName>LAMBERTS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11-13 BOULEVARD DE LA FOIRE</street1>
+                <city>LUXEMBOURG</city>
+                <stateOrCountry>N4</stateOrCountry>
+                <stateOrCountryDescription>LUXEMBOURG</stateOrCountryDescription>
+                <zipCode>L-1258</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>CLASS A MANAGER OF THE GENERAL PARTNER OF INCUS CAPITAL EUROPEAN CREDIT FUND V SCSP</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MARTIN</firstName>
+                <lastName>POMMIER</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11-13 BOULEVARD DE LA FOIRE</street1>
+                <city>LUXEMBOURG</city>
+                <stateOrCountry>N4</stateOrCountry>
+                <stateOrCountryDescription>LUXEMBOURG</stateOrCountryDescription>
+                <zipCode>L-1258</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>CLASS B MANAGER OF THE GENERAL PARTNER OF INCUS CAPITAL EUROPEAN CREDIT FUND V SCSP</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>JASON</firstName>
+                <lastName>SNEAH</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>C/O MAPLES CORPORATE SERVICES LIMITED</street1>
+                <street2>PO BOX 309, UGLAND HOUSE</street2>
+                <city>GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1104</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF THE GENERAL PARTNER OF INCUS CAPITAL EUROPEAN CREDIT FUND V FEEDER LP AND INCUS CAPITAL EUROPEAN CREDIT FUND V (EURO) FEEDER LP</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>RACHEL</firstName>
+                <lastName>WILLIAMS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>C/O MAPLES CORPORATE SERVICES LIMITED</street1>
+                <street2>PO BOX 309, UGLAND HOUSE</street2>
+                <city>GRAND CAYMAN</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1104</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>DIRECTOR OF THE GENERAL PARTNER OF INCUS CAPITAL EUROPEAN CREDIT FUND V FEEDER LP AND INCUS CAPITAL EUROPEAN CREDIT FUND V (EURO) FEEDER LP</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <yetToOccur>true</yetToOccur>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>0</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>0</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Incus Capital European Credit Fund V SCSp</issuerName>
+                <signatureName>MARTIN POMMIER</signatureName>
+                <nameOfSigner>MARTIN POMMIER</nameOfSigner>
+                <signatureTitle>CLASS B MANAGER OF THE GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-07-16</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Incus Capital European Credit Fund V Feeder LP</issuerName>
+                <signatureName>JASON SNEAH</signatureName>
+                <nameOfSigner>JASON SNEAH</nameOfSigner>
+                <signatureTitle>DIRECTOR OF THE GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-07-16</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Incus Capital European Credit Fund V (Euro) Feeder LP</issuerName>
+                <signatureName>JASON SNEAH</signatureName>
+                <nameOfSigner>JASON SNEAH</nameOfSigner>
+                <signatureTitle>DIRECTOR OF THE GENERAL PARTNER</signatureTitle>
+                <signatureDate>2025-07-16</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

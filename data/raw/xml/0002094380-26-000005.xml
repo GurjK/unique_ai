@@ -1,0 +1,363 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002094380</cik>
+        <entityName>True West Capital Partners Fund IV, LP</entityName>
+        <issuerAddress>
+            <street1>10880 WILSHIRE BLVD.</street1>
+            <street2>SUITE 2090</street2>
+            <city>LOS ANGELES</city>
+            <stateOrCountry>CA</stateOrCountry>
+            <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+            <zipCode>90024</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(503) 961-5646</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>True West Capital Partners GP IV, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>True West Management Company, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Management Company</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Iain</firstName>
+                <middleName>G.</middleName>
+                <lastName>Douglas</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Managing Member of the General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Steven</firstName>
+                <middleName>R.</middleName>
+                <lastName>Wilkins</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Managing Member of the General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Brian</firstName>
+                <middleName>M.</middleName>
+                <lastName>Hayden</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Member of the General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Alex</firstName>
+                <lastName>Rocca</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Member of the General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Todd</firstName>
+                <lastName>Morris</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>10880 Wilshire Blvd</street1>
+                <street2>Suite 2090</street2>
+                <city>Los Angeles</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>90024</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Member of the General Partner</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002094380-26-000003</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-10-24</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Amplify Community Investment Partners, LLC</recipientName>
+                <recipientCRDNumber>326530</recipientCRDNumber>
+                <associatedBDName>Eric James Rosiak</associatedBDName>
+                <associatedBDCRDNumber>5352200</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1688 MERIDIAN AVENUE</street1>
+                    <street2>SUITE 700</street2>
+                    <city>MIAMI BEACH</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33139</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>HI</state>
+                    <description>HAWAII</description>
+                    <state>PR</state>
+                    <description>PUERTO RICO</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>IA</state>
+                    <description>IOWA</description>
+                    <state>ME</state>
+                    <description>MAINE</description>
+                    <state>ID</state>
+                    <description>IDAHO</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>IN</state>
+                    <description>INDIANA</description>
+                    <state>MS</state>
+                    <description>MISSISSIPPI</description>
+                    <state>AK</state>
+                    <description>ALASKA</description>
+                    <state>AL</state>
+                    <description>ALABAMA</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                    <state>AR</state>
+                    <description>ARKANSAS</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>ND</state>
+                    <description>NORTH DAKOTA</description>
+                    <state>NE</state>
+                    <description>NEBRASKA</description>
+                    <state>RI</state>
+                    <description>RHODE ISLAND</description>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>NH</state>
+                    <description>NEW HAMPSHIRE</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>VT</state>
+                    <description>VERMONT</description>
+                    <state>NM</state>
+                    <description>NEW MEXICO</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>NV</state>
+                    <description>NEVADA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>SC</state>
+                    <description>SOUTH CAROLINA</description>
+                    <state>SD</state>
+                    <description>SOUTH DAKOTA</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>WV</state>
+                    <description>WEST VIRGINIA</description>
+                    <state>WY</state>
+                    <description>WYOMING</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>KY</state>
+                    <description>KENTUCKY</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>LA</state>
+                    <description>LOUISIANA</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                    <state>DC</state>
+                    <description>DISTRICT OF COLUMBIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>81417526</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>44</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>350000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The management company will receive management fees in an amount based off the amount of securities sold.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>True West Capital Partners Fund IV, LP</issuerName>
+                <signatureName>/s/ Steven R. Wilkins</signatureName>
+                <nameOfSigner>Steven R. Wilkins</nameOfSigner>
+                <signatureTitle>Managing Member of General Partner of Issuer</signatureTitle>
+                <signatureDate>2026-10-13</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

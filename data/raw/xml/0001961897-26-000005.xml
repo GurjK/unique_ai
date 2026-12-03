@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001961897</cik>
+        <entityName>Peak Growth &amp; Equity Fund, LLC</entityName>
+        <issuerAddress>
+            <street1>1845 PRECINCT LINE ROAD</street1>
+            <street2>SUITE 215</street2>
+            <city>HURST</city>
+            <stateOrCountry>TX</stateOrCountry>
+            <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+            <zipCode>76054</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>817-380-5756</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2021</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ryan</firstName>
+                <lastName>Bowers</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1845 Precinct Line Road</street1>
+                <street2>Suite 215</street2>
+                <city>Hurst</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>76054</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Issuer is acquiring 100% ownership interests in Peak Holdings Group LLC, which was founded and/or owned by Bowers Investments, Inc. (which is owned by Ryan Bowers) and Todd Bowers in exchange for units of Peak Growth &amp; Equity Fund, LLC.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Todd</firstName>
+                <lastName>Bowers</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1845 Precinct Line Road</street1>
+                <street2>Suite 215</street2>
+                <city>Hurst</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>76054</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Issuer is acquiring 100% ownership interests in Peak Holdings Group LLC, which was founded and/or owned by Bowers Investments, Inc. (which is owned by Ryan Bowers) and Todd Bowers, in exchange for units of Peak Growth &amp; Equity Fund, LLC.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001961897-23-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2021-11-30</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isDebtType>true</isDebtType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>true</isBusinessCombinationTransaction>
+            <clarificationOfResponse>Issuer has acquired 100% ownership interests in Peak Holdings Group LLC (which was founded and/or owned by Bowers Investments, Inc.(owned by Ryan Bowers), Todd Bowers, &amp; Jon Bowers) for $2,000,000 in cash and $22,000,000 in Units pursuant to offering.</clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>25000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>J. Alden Associates, Inc.</recipientName>
+                <recipientCRDNumber>40002</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>37 West Avenue</street1>
+                    <street2>Suite 301</street2>
+                    <city>Wayne</city>
+                    <stateOrCountry>PA</stateOrCountry>
+                    <stateOrCountryDescription>PENNSYLVANIA</stateOrCountryDescription>
+                    <zipCode>19087</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>ID</state>
+                    <description>IDAHO</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>NV</state>
+                    <description>NEVADA</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>WY</state>
+                    <description>WYOMING</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>35000000</totalOfferingAmount>
+            <totalAmountSold>30375000</totalAmountSold>
+            <totalRemaining>4625000</totalRemaining>
+            <clarificationOfResponse>$22,000,000 of Units were issued to Bowers Investments, Inc., Todd Bowers, and Jon Bowers as part of the exchange described above, and are included in Total Offering Amount and Total Amount Sold. Remainder of offering is cash sales</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>48</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>20000</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>No further sales which incurred a Sales Commission have been or will be made.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>24000000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>$2 million in cash was paid and $22 million worth of Class A Units was issued to Ryan Bowers, Todd Bowers, and Jon Bowers in exchange for the Company acquiring 100% of the ownership interests in Peak Holding Group</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Peak Growth &amp; Equity Fund, LLC</issuerName>
+                <signatureName>Carolyn Gonzales</signatureName>
+                <nameOfSigner>Carolyn Gonzales</nameOfSigner>
+                <signatureTitle>Attorney in Fact</signatureTitle>
+                <signatureDate>2026-10-19</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

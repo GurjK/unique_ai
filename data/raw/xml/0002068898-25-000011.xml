@@ -1,0 +1,416 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002068898</cik>
+        <entityName>Blue Owl Real Estate Exchange III DST</entityName>
+        <issuerAddress>
+            <street1>150 N. RIVERSIDE PLAZA</street1>
+            <street2>37TH FLOOR</street2>
+            <city>CHICAGO</city>
+            <stateOrCountry>IL</stateOrCountry>
+            <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+            <zipCode>60606</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(312) 741-1819</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Delaware Statutory Trust</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Blue Owl Real Estate Exchange LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>150 N. Riverside Plaza</street1>
+                <street2>37th Floor</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Sponsor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Blue Owl Real Estate Exchange DST Manager LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>150 N. Riverside Plaza</street1>
+                <street2>37th Floor</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Blue Owl Real Estate Exchange Depositor LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>150 N. Riverside Plaza</street1>
+                <street2>37th Floor</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Depositor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Neena</firstName>
+                <lastName>Reddy</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>150 N. Riverside Plaza</street1>
+                <street2>37th Floor</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Counsel and Secretary of the Member of the Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002068898-25-000010</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-05-29</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>250000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>RBC Capital Markets, LLC</recipientName>
+                <recipientCRDNumber>31194</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>200 Vesey Street</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10281</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>IA</state>
+                    <description>IOWA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>NE</state>
+                    <description>NEBRASKA</description>
+                    <state>NH</state>
+                    <description>NEW HAMPSHIRE</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Roger Bowlin</recipientName>
+                <recipientCRDNumber>1905652</recipientCRDNumber>
+                <associatedBDName>Aurora Securities</associatedBDName>
+                <associatedBDCRDNumber>46147</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>650 NE Holladay Street</street1>
+                    <street2>Suite 1600</street2>
+                    <city>Portland</city>
+                    <stateOrCountry>OR</stateOrCountry>
+                    <stateOrCountryDescription>OREGON</stateOrCountryDescription>
+                    <zipCode>97232</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Cheryl L. Young</recipientName>
+                <recipientCRDNumber>3065471</recipientCRDNumber>
+                <associatedBDName>Rockefeller Financial LLC</associatedBDName>
+                <associatedBDCRDNumber>291361</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>750 University Avenue</street1>
+                    <street2>Suite 240</street2>
+                    <city>Los Gatos</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>95032</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Merrill Lynch, Pierce, Fenner &amp; Smith Incorporated</recipientName>
+                <recipientCRDNumber>7691</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Bryant Park</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>SC</state>
+                    <description>SOUTH CAROLINA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>UT</state>
+                    <description>UTAH</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>JR Broadbent</recipientName>
+                <recipientCRDNumber>3132498</recipientCRDNumber>
+                <associatedBDName>DFPG Investments, LLC</associatedBDName>
+                <associatedBDCRDNumber>155576</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>9017 South Riverside Drive</street1>
+                    <street2>Suite 210</street2>
+                    <city>Sandy</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84070</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>David Maurer</recipientName>
+                <recipientCRDNumber>3236029</recipientCRDNumber>
+                <associatedBDName>MML Investors Services, LLC</associatedBDName>
+                <associatedBDCRDNumber>10409</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>10 Lake Center Executive Park</street1>
+                    <street2>401 Route 73 North, Suite 201</street2>
+                    <city>Marlton</city>
+                    <stateOrCountry>NJ</stateOrCountry>
+                    <stateOrCountryDescription>NEW JERSEY</stateOrCountryDescription>
+                    <zipCode>08053</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Gregory Avallon</recipientName>
+                <recipientCRDNumber>5432689</recipientCRDNumber>
+                <associatedBDName>MML Investors Services, LLC</associatedBDName>
+                <associatedBDCRDNumber>10409</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>6080 Center Drive</street1>
+                    <street2>Suite 120</street2>
+                    <city>Los Angeles</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>90045</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>NH</state>
+                    <description>NEW HAMPSHIRE</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>McKenna Duncan</recipientName>
+                <recipientCRDNumber>7310472</recipientCRDNumber>
+                <associatedBDName>Realized Financial, Inc.</associatedBDName>
+                <associatedBDCRDNumber>22333</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 West 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Lauren Loucks</recipientName>
+                <recipientCRDNumber>6418285</recipientCRDNumber>
+                <associatedBDName>DFPG Investments, LLC</associatedBDName>
+                <associatedBDCRDNumber>155576</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>462 East 800 North</street1>
+                    <city>Orem</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84097</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Tim Whipple</recipientName>
+                <recipientCRDNumber>2829688</recipientCRDNumber>
+                <associatedBDName>DFPG Investments, LLC</associatedBDName>
+                <associatedBDCRDNumber>155576</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>462 East 800 North</street1>
+                    <city>Orem</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84097</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>103008086</totalOfferingAmount>
+            <totalAmountSold>97382324</totalAmountSold>
+            <totalRemaining>5625762</totalRemaining>
+            <clarificationOfResponse>Regarding Item 11, the Issuer may accept smaller investments in the Sponsor's sole discretion.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>101</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>6180485</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse>Sales Commissions include estimates of the maximum amount of the Upfront Sales Load that may be paid for the entire offering.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>1287601</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Item 16 is an estimate of expense reimbursements that may accrue to one or more Related Persons.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Blue Owl Real Estate Exchange III DST</issuerName>
+                <signatureName>/s/ Andrew Morris</signatureName>
+                <nameOfSigner>Andrew Morris</nameOfSigner>
+                <signatureTitle>Authorized Signatory</signatureTitle>
+                <signatureDate>2025-10-23</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

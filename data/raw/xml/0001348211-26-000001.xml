@@ -1,0 +1,184 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001348211</cik>
+        <entityName>Chilton Small Cap &amp; Mid Cap International (BVI) Ltd.</entityName>
+        <issuerAddress>
+            <street1>C/O CITCO FUND SERVICES CURACAO</street1>
+            <street2>KAYA FLAMBOYAN 9</street2>
+            <city>CURACAO</city>
+            <stateOrCountry>P8</stateOrCountry>
+            <stateOrCountryDescription>NETHERLANDS ANTILLES</stateOrCountryDescription>
+            <zipCode>00000</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>1-203-352-4000</issuerPhoneNumber>
+        <jurisdictionOfInc>VIRGIN ISLANDS, BRITISH</jurisdictionOfInc>
+        <edgarPreviousNameList>
+            <previousName>Chilton Small Cap International (BVI), Ltd.</previousName>
+            <previousName>CHILTON SMALL CAP INTERNATIONAL (BVI) LTD.</previousName>
+            <previousName>CHILTON SMALL CAP INTERNATIONAL BVI LTD.</previousName>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>Chilton Investment Company, Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1290 EAST MAIN STREET, 1ST FLOOR</street1>
+                <city>STAMFORD</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06902</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Charles</firstName>
+                <middleName>E.</middleName>
+                <lastName>Abrecht</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Pelikanweg 9</street1>
+                <city>BASEL</city>
+                <stateOrCountry>V8</stateOrCountry>
+                <stateOrCountryDescription>SWITZERLAND</stateOrCountryDescription>
+                <zipCode>4054</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Richard</firstName>
+                <middleName>L.</middleName>
+                <lastName>Chilton</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1290 EAST MAIN STREET, 1ST FLOOR</street1>
+                <city>STAMFORD</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06902</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Louis-Frederic</firstName>
+                <middleName>L.</middleName>
+                <lastName>de Pfyffer</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>BASTIONS PARTNERS OFFICE SA</street1>
+                <street2>Route de Chene 61 A</street2>
+                <city>GENEVA</city>
+                <stateOrCountry>V8</stateOrCountry>
+                <stateOrCountryDescription>SWITZERLAND</stateOrCountryDescription>
+                <zipCode>1208</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001348211-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2002-01-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>1243173869</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>214</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Chilton Investment Company, Inc., as general partner of the master fund in which the issuer invests substantially all its assets, receives a customary annual management fee and a performance allocation.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Chilton Small Cap &amp; Mid Cap International (BVI) Ltd.</issuerName>
+                <signatureName>/s/ Peter Kim</signatureName>
+                <nameOfSigner>Peter Kim</nameOfSigner>
+                <signatureTitle>MD, General Counsel &amp; CCO of the General Partner</signatureTitle>
+                <signatureDate>2026-07-30</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

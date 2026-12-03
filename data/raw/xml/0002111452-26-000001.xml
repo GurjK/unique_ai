@@ -1,0 +1,271 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002111452</cik>
+        <entityName>CNG 2026 School Vehicles I, LLC</entityName>
+        <issuerAddress>
+            <street1>121 NE 50TH ST</street1>
+            <city>OKLAHOMA CITY</city>
+            <stateOrCountry>OK</stateOrCountry>
+            <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+            <zipCode>73105</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>405-286-9759</issuerPhoneNumber>
+        <jurisdictionOfInc>OKLAHOMA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2026</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Donald</firstName>
+                <middleName>Lee</middleName>
+                <lastName>Dillingham</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>121 NE 50th St</street1>
+                <city>Oklahoma City</city>
+                <stateOrCountry>OK</stateOrCountry>
+                <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                <zipCode>73105</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Sole member and manager of the Manager of the Issuer and took part in the Issuer's founding and organization.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>LLC</firstName>
+                <lastName>Green Energy Solutions</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>265 Industrial Blvd.</street1>
+                <city>Goldsby</city>
+                <stateOrCountry>OK</stateOrCountry>
+                <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                <zipCode>73093</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>The Issuer's initial sole owner and took part in the Issuer's founding and organization.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>LLC</firstName>
+                <lastName>CNG Associates</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>121 NE 50th Street</street1>
+                <city>Oklahoma City</city>
+                <stateOrCountry>OK</stateOrCountry>
+                <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                <zipCode>73105</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>The Issuer's sole Manager and took part in the Issuer's founding and
+organization.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Energy</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2026-10-29</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>5000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Oak Hills Securities, Inc.</recipientName>
+                <recipientCRDNumber>145579</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th St</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Donald Lee Dillingham</recipientName>
+                <recipientCRDNumber>1310888</recipientCRDNumber>
+                <associatedBDName>Oak Hills Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>145579</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th Street</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Mark Nelson Holloway</recipientName>
+                <recipientCRDNumber>1342511</recipientCRDNumber>
+                <associatedBDName>Oak Hills Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>145579</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th Street</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Gregory Paul Gilbert</recipientName>
+                <recipientCRDNumber>6689593</recipientCRDNumber>
+                <associatedBDName>Oak Hills Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>145579</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th Street</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Gary Bruce Fraley</recipientName>
+                <recipientCRDNumber>4630978</recipientCRDNumber>
+                <associatedBDName>Oak Hills Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>145579</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th Street</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Gregory Wallace Pierce</recipientName>
+                <recipientCRDNumber>5158320</recipientCRDNumber>
+                <associatedBDName>Oak Hills Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>145579</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>121 NE 50th Street</street1>
+                    <city>Oklahoma City</city>
+                    <stateOrCountry>OK</stateOrCountry>
+                    <stateOrCountryDescription>OKLAHOMA</stateOrCountryDescription>
+                    <zipCode>73105</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>10000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>1</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>500000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>5% commission, $500,000 commission assuming $10,000,000 in subscriptions; commission to be paid by Green Energy Solutions, LLC (which will be paid from its own assets and not from the sale of the Preferred Units).</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>10000000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Assuming sales of (a) Preferred Units in this offering of $10MM and (b) the separate sale to Green Energy Solutions, LLC (GES) of $2MM of A Units, gross proceeds of (a) and (b) will be used to purchase Conversion Equipment from GES.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>CNG 2026 School Vehicles I, LLC</issuerName>
+                <signatureName>Donald L. Dillingham</signatureName>
+                <nameOfSigner>Donald L. Dillingham</nameOfSigner>
+                <signatureTitle>Manager of the Manager</signatureTitle>
+                <signatureDate>2026-11-13</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

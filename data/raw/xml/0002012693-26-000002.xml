@@ -1,0 +1,204 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002012693</cik>
+        <entityName>Glenorchy Macro Value Fund (US) LLC</entityName>
+        <issuerAddress>
+            <street1>257 DESMOND'S ROAD</street1>
+            <city>BOOROLITE</city>
+            <stateOrCountry>C3</stateOrCountry>
+            <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+            <zipCode>3723</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>61 416 433 041</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2022</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002013106</cik>
+            <entityName>Glenorchy Macro Value Fund LP</entityName>
+            <issuerAddress>
+                <street1>257 DESMOND'S ROAD</street1>
+                <city>BOOROLITE</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>3723</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>61 416 433 041</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2022</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Bradley</firstName>
+                <middleName>T.</middleName>
+                <lastName>McFadden</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>257 Desmond's Road</street1>
+                <city>Boorolite, Victoria</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>3723</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationship is with Glenorchy Macro Value GP Ltd. as Managing Member/General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <middleName>M.</middleName>
+                <lastName>MacIntosh</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>257 Desmond's Road</street1>
+                <city>Boorolite, Victoria</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>3723</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationship is with Glenorchy Macro Value GP Ltd. as Managing Member/General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>George</firstName>
+                <lastName>Gammon</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>257 Desmond's Road</street1>
+                <city>Boorolite, Victoria</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>3723</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationship is with Glenorchy Macro Value GP Ltd. as Managing Member/General Partner</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002012693-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2024-03-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>200000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>6010365</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>13</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The Managing Member or its affiliate is entitled to receive an annual management fee in an amount equal to a specified percentage of assets under management.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Glenorchy Macro Value Fund (US) LLC</issuerName>
+                <signatureName>Bradley T. McFadden</signatureName>
+                <nameOfSigner>Bradley T. McFadden</nameOfSigner>
+                <signatureTitle>Director of Glenorchy Macro Value GP Ltd.</signatureTitle>
+                <signatureDate>2026-02-20</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Glenorchy Macro Value Fund LP</issuerName>
+                <signatureName>Bradley T. McFadden</signatureName>
+                <nameOfSigner>Bradley T. McFadden</nameOfSigner>
+                <signatureTitle>Director of Glenorchy Macro Value GP Ltd.</signatureTitle>
+                <signatureDate>2026-02-20</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

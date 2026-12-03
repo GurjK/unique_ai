@@ -1,0 +1,142 @@
+[
+  {
+    "candidate_records": [
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "AU",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (AUSTRALIA) SERVICES PTY LIMITED",
+        "legal_address_country": "AU",
+        "legal_address_region": "AU-NSW",
+        "lei": "254900GQI61MEQ8UX191",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "GB",
+        "gleif_legal_name": "First Sentier Investors UK Holdings Limited",
+        "legal_address_country": "GB",
+        "legal_address_region": null,
+        "lei": "254900R1RERLR2T3E193",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "GB",
+        "gleif_legal_name": "First Sentier Investors (UK) Services Limited",
+        "legal_address_country": "GB",
+        "legal_address_region": null,
+        "lei": "254900Z5MSBDKE2JI071",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "GB",
+        "gleif_legal_name": "First Sentier Investors (UK) IM Limited",
+        "legal_address_country": "GB",
+        "legal_address_region": null,
+        "lei": "54930008T8YNZEVBCW26",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "US-DE",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (US) LLC",
+        "legal_address_country": "US",
+        "legal_address_region": "US-DE",
+        "lei": "54930037V9UHRXUK1441",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "SG",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (SINGAPORE)",
+        "legal_address_country": "SG",
+        "legal_address_region": "SG-01",
+        "lei": "54930092SQ6AQJ7TY320",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "AU",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (AUSTRALIA) RE LTD",
+        "legal_address_country": "AU",
+        "legal_address_region": "AU-NSW",
+        "lei": "549300KLLGQ16LRTOQ34",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "US-DE",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (US) INFRASTRUCTURE GP LLC",
+        "legal_address_country": "US",
+        "legal_address_region": "US-DE",
+        "lei": "549300LGUMCGC1ES3525",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "AU",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (AUSTRALIA) IM LTD",
+        "legal_address_country": "AU",
+        "legal_address_region": "AU-NSW",
+        "lei": "549300MACVLN46DK7389",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      },
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "GB",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (UK) FUNDS LIMITED",
+        "legal_address_country": "GB",
+        "legal_address_region": null,
+        "lei": "549300YKVT8BRR7R4304",
+        "match_method": "fuzzy_name",
+        "registration_status": "ISSUED"
+      }
+    ],
+    "entity_id": "2732fbd7bf4d583afa11",
+    "filing_count": 1,
+    "issuer_ciks": [
+      "0000000002"
+    ],
+    "issuer_name": "First Sentier Investors US",
+    "jurisdiction_of_inc": "United States",
+    "match_status": "fuzzy_candidates",
+    "source_names": [
+      "First Sentier Investors US"
+    ]
+  },
+  {
+    "candidate_records": [
+      {
+        "gleif_category": "GENERAL",
+        "gleif_jurisdiction": "US-DE",
+        "gleif_legal_name": "FIRST SENTIER INVESTORS (US) LLC",
+        "legal_address_country": "US",
+        "legal_address_region": "US-DE",
+        "lei": "54930037V9UHRXUK1441",
+        "match_method": "direct_name_exact",
+        "registration_status": "ISSUED"
+      }
+    ],
+    "entity_id": "8cea52119f4d9e69a9bf",
+    "filing_count": 1,
+    "issuer_ciks": [
+      "0000000001"
+    ],
+    "issuer_name": "FIRST SENTIER INVESTORS (US) LLC",
+    "jurisdiction_of_inc": "United States",
+    "match_status": "direct_name_exact",
+    "source_names": [
+      "FIRST SENTIER INVESTORS (US) LLC"
+    ]
+  }
+]

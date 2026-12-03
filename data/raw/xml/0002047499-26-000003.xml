@@ -1,0 +1,332 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002047499</cik>
+        <entityName>Brookfield Infrastructure Debt Fund IV LP</entityName>
+        <issuerAddress>
+            <street1>BROOKFIELD ASSET MANAGEMENT LTD.</street1>
+            <street2>BROOKFIELD PL, 250 VESEY ST, 15TH FLOOR</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10281-1023</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(212) 417-7000</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002047501</cik>
+            <entityName>Brookfield Infrastructure Debt Fund IV-A LP</entityName>
+            <issuerAddress>
+                <street1>BROOKFIELD ASSET MANAGEMENT LTD.</street1>
+                <street2>BROOKFIELD PL, 250 VESEY ST, 15TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10281-1023</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>(212) 417-7000</issuerPhoneNumber>
+            <jurisdictionOfInc>ONTARIO, CANADA</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2024</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002047502</cik>
+            <entityName>Brookfield Infrastructure Debt Fund IV-B LP</entityName>
+            <issuerAddress>
+                <street1>BROOKFIELD ASSET MANAGEMENT LTD.</street1>
+                <street2>BROOKFIELD PL, 250 VESEY ST, 15TH FLOOR</street2>
+                <city>NEW YORK</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10281-1023</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>(212) 417-7000</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2024</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <lastName>Tribley</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Maples Corporate Services Limited</street1>
+                <street2>309 Ugland House</street2>
+                <city>Grand Cayman</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1104</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the General Partner of Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <lastName>O'Connor</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Maples Corporate Services Limited</street1>
+                <street2>309 Ugland House</street2>
+                <city>Grand Cayman</city>
+                <stateOrCountry>E9</stateOrCountry>
+                <stateOrCountryDescription>CAYMAN ISLANDS</stateOrCountryDescription>
+                <zipCode>KY1-1104</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the General Partner of Issuers</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002047499-24-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2024-12-31</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Brookfield Private Advisors LLC</recipientName>
+                <recipientCRDNumber>151423</recipientCRDNumber>
+                <associatedBDName>Brookfield Private Advisors LLC</associatedBDName>
+                <associatedBDCRDNumber>151423</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Brookfield Asset Management Ltd.</street1>
+                    <street2>Brookfield Pl, 250 Vesey St, 15th Floor</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10281-1023</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Private Capital (UK) Limited</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Brookfield Private Capital (UK) Limited</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Canada Square, Level 25</street1>
+                    <city>London</city>
+                    <stateOrCountry>X0</stateOrCountry>
+                    <stateOrCountryDescription>UNITED KINGDOM</stateOrCountryDescription>
+                    <zipCode>E14 5AA</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Singapore Pte. Ltd</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Brookfield Singapore Pte. Ltd</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Income at Raffles</street1>
+                    <street2>16 Collyer Quay #19-00</street2>
+                    <city>Singapore</city>
+                    <stateOrCountry>U0</stateOrCountry>
+                    <stateOrCountryDescription>SINGAPORE</stateOrCountryDescription>
+                    <zipCode>049318</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Advisors (Hong Kong) Ltd</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Brookfield Advisors (Hong Kong) Ltd</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2302 Prosperity Tower</street1>
+                    <street2>39 Queens Road</street2>
+                    <city>Central</city>
+                    <stateOrCountry>K3</stateOrCountry>
+                    <stateOrCountryDescription>HONG KONG</stateOrCountryDescription>
+                    <zipCode>999077</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Investment Management (Canada) ULC</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Brookfield Investment Management (Canada) ULC</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Brookfield Place, Suite 300</street1>
+                    <street2>181 Bay Street</street2>
+                    <city>Toronto</city>
+                    <stateOrCountry>A6</stateOrCountry>
+                    <stateOrCountryDescription>ONTARIO, CANADA</stateOrCountryDescription>
+                    <zipCode>M5J 2T3</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Oaktree Wealth Solutions LLC</recipientName>
+                <recipientCRDNumber>313390</recipientCRDNumber>
+                <associatedBDName>Brookfield Oaktree Wealth Solutions LLC</associatedBDName>
+                <associatedBDCRDNumber>313390</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>225 Liberty Street, 43rd Floor</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10281</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Brookfield Capital Securities Ltd.</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Brookfield Capital Securities Ltd.</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>10 Carrington Street, Level 19</street1>
+                    <city>Sydney</city>
+                    <stateOrCountry>C3</stateOrCountry>
+                    <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                    <zipCode>NSW 2000</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>2759739000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>Amount disclosed in 13 and number of investors disclosed in 14 reflects sales exempt from registration under Reg D and/or other available exemptions and includes commitments from sponsor that may be satisfied through or alongside the issuers</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>19</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>42500000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>The figure disclosed above reflects estimated amounts expected to be paid to placement agents in respect of sales exempt from registration under Regulation D and/or other available exemptions and includes amounts paid to Brookfield affiliates</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Brookfield Infrastructure Debt Fund IV LP</issuerName>
+                <signatureName>Christopher Tribley</signatureName>
+                <nameOfSigner>Christopher Tribley</nameOfSigner>
+                <signatureTitle>Director of General Partner of Issuer</signatureTitle>
+                <signatureDate>2026-01-06</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Brookfield Infrastructure Debt Fund IV-A LP</issuerName>
+                <signatureName>Christopher Tribley</signatureName>
+                <nameOfSigner>Christopher Tribley</nameOfSigner>
+                <signatureTitle>Director of General Partner of Issuer</signatureTitle>
+                <signatureDate>2026-01-06</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Brookfield Infrastructure Debt Fund IV-B LP</issuerName>
+                <signatureName>Christopher Tribley</signatureName>
+                <nameOfSigner>Christopher Tribley</nameOfSigner>
+                <signatureTitle>Director of General Partner of Issuer</signatureTitle>
+                <signatureDate>2026-01-06</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

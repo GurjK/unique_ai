@@ -1,0 +1,528 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002085708</cik>
+        <entityName>JLLX Diversified 10, DST</entityName>
+        <issuerAddress>
+            <street1>333 WEST WACKER DRIVE, SUITE 2300</street1>
+            <city>CHICAGO</city>
+            <stateOrCountry>IL</stateOrCountry>
+            <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+            <zipCode>60606</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>3128974000</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Statutory Trust</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>[none]</firstName>
+                <lastName>JLL Exchange TRS, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 W Wacker Drive</street1>
+                <street2>Suite 2300</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>[none]</firstName>
+                <lastName>LaSalle Investment Management, Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 W Wacker Drive</street1>
+                <street2>Suite 2300</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Gregory</firstName>
+                <middleName>A.</middleName>
+                <lastName>Falk</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>333 W Wacker Drive</street1>
+                <street2>Suite 2300</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60606</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002085708-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-09-17</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>75000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>LaSalle Investment Management Distributors, LLC</recipientName>
+                <recipientCRDNumber>157625</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>333 W Wacker Drive</street1>
+                    <street2>Suite 2300</street2>
+                    <city>Chicago</city>
+                    <stateOrCountry>IL</stateOrCountry>
+                    <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                    <zipCode>60606</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>VINCE TAT ON LEE</recipientName>
+                <recipientCRDNumber>5455223</recipientCRDNumber>
+                <associatedBDName>COLDSTREAM SECURITIES, INC.</associatedBDName>
+                <associatedBDCRDNumber>46835</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>ONE 100TH AVENUE NE SUITE 102</street1>
+                    <city>BELLEVUE</city>
+                    <stateOrCountry>WA</stateOrCountry>
+                    <stateOrCountryDescription>WASHINGTON</stateOrCountryDescription>
+                    <zipCode>98004</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NM</state>
+                    <description>NEW MEXICO</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>MICHAEL PARIS</recipientName>
+                <recipientCRDNumber>5087636</recipientCRDNumber>
+                <associatedBDName>COMMONWEALTH FINANCIAL NETWORK</associatedBDName>
+                <associatedBDCRDNumber>8032</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>275 WYMAN STREET, STE. 400</street1>
+                    <city>WALTHAM</city>
+                    <stateOrCountry>MA</stateOrCountry>
+                    <stateOrCountryDescription>MASSACHUSETTS</stateOrCountryDescription>
+                    <zipCode>02451</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>ERIC T WATSON</recipientName>
+                <recipientCRDNumber>4560069</recipientCRDNumber>
+                <associatedBDName>COMMONWEALTH FINANCIAL NETWORK</associatedBDName>
+                <associatedBDCRDNumber>8032</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>275 WYMAN STREET, STE. 400</street1>
+                    <city>WALTHAM</city>
+                    <stateOrCountry>MA</stateOrCountry>
+                    <stateOrCountryDescription>MASSACHUSETTS</stateOrCountryDescription>
+                    <zipCode>02451</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>JUSTIN T BITNER</recipientName>
+                <recipientCRDNumber>2657254</recipientCRDNumber>
+                <associatedBDName>COMMONWEALTH FINANCIAL NETWORK</associatedBDName>
+                <associatedBDCRDNumber>8032</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>275 WYMAN STREET, STE. 400</street1>
+                    <city>WALTHAM</city>
+                    <stateOrCountry>MA</stateOrCountry>
+                    <stateOrCountryDescription>MASSACHUSETTS</stateOrCountryDescription>
+                    <zipCode>02451</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investments Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3909 RESEARCH PARK DRIVE, SUITE 200</street1>
+                    <city>ANN ARBOR</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DAI SECURITIES LLC</recipientName>
+                <recipientCRDNumber>36673</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2800 CENTURY PARKWAY NE, SUITE 650</street1>
+                    <city>ATLANTA</city>
+                    <stateOrCountry>GA</stateOrCountry>
+                    <stateOrCountryDescription>GEORGIA</stateOrCountryDescription>
+                    <zipCode>30345</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>BRIAN PERKINS</recipientName>
+                <recipientCRDNumber>5630932</recipientCRDNumber>
+                <associatedBDName>EMERSON EQUITY LLC</associatedBDName>
+                <associatedBDCRDNumber>130032</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>155 BOVET ROAD, SUITE 725</street1>
+                    <city>SAN MATEO</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>94402</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>KELLY CLYDE</recipientName>
+                <recipientCRDNumber>4825839</recipientCRDNumber>
+                <associatedBDName>INDEPENDENT FINANCIAL GROUP, LLC</associatedBDName>
+                <associatedBDCRDNumber>7717</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>12671 HIGH BLUFF DRIVE, SUITE 200</street1>
+                    <city>SAN DIEGO</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92130</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>JOHN MCKEON</recipientName>
+                <recipientCRDNumber>5286647</recipientCRDNumber>
+                <associatedBDName>INDEPENDENT FINANCIAL GROUP, LLC</associatedBDName>
+                <associatedBDCRDNumber>7717</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>12671 HIGH BLUFF DRIVE, SUITE 200</street1>
+                    <city>SAN DIEGO</city>
+                    <stateOrCountry>CA</stateOrCountry>
+                    <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                    <zipCode>92130</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>MELISSA GREGORY GARRETT</recipientName>
+                <recipientCRDNumber>4979737</recipientCRDNumber>
+                <associatedBDName>JANNEY MONTGOMERY SCOTT LLC</associatedBDName>
+                <associatedBDCRDNumber>463</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1717 ARCH STREET</street1>
+                    <city>PHILADELPHIA</city>
+                    <stateOrCountry>PA</stateOrCountry>
+                    <stateOrCountryDescription>PENNSYLVANIA</stateOrCountryDescription>
+                    <zipCode>19103</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>David Nathaniel Gaines</recipientName>
+                <recipientCRDNumber>7923185</recipientCRDNumber>
+                <associatedBDName>JONES LANG LASALLE SECURITIES, LLC</associatedBDName>
+                <associatedBDCRDNumber>120738</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>200 EAST RANDOLPH DRIVE, 44TH FLOOR</street1>
+                    <city>CHICAGO</city>
+                    <stateOrCountry>IL</stateOrCountry>
+                    <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                    <zipCode>60601</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>LPL FINANCIAL LLC</recipientName>
+                <recipientCRDNumber>6413</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1055 LPL WAY</street1>
+                    <city>FOR MILL</city>
+                    <stateOrCountry>SC</stateOrCountry>
+                    <stateOrCountryDescription>SOUTH CAROLINA</stateOrCountryDescription>
+                    <zipCode>29715</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>MERRILL LYNCH, PIERCE, FENNER &amp; SMITH INCORPORATED</recipientName>
+                <recipientCRDNumber>7691</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>ONE BRYANT PARK</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>MORGAN STANLEY</recipientName>
+                <recipientCRDNumber>149777</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>2000 WESTCHESTER AVENUE</street1>
+                    <city>PURCHASE</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10577</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>RBC CAPITAL MARKETS, LLC</recipientName>
+                <recipientCRDNumber>31194</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>200 VESEY ST.</street1>
+                    <city>NEW YORK</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10281</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>BRIANNA NICOLE ARMSTRONG</recipientName>
+                <recipientCRDNumber>7570195</recipientCRDNumber>
+                <associatedBDName>REALIZED FINANCIAL, INC.</associatedBDName>
+                <associatedBDCRDNumber>22333</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13TH STREET</street1>
+                    <city>AUSTIN</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DRAYTON LANDRUM HENDERSON</recipientName>
+                <recipientCRDNumber>5166286</recipientCRDNumber>
+                <associatedBDName>ROBERT W. BAIRD &amp; CO. INCORPORATED</associatedBDName>
+                <associatedBDCRDNumber>8158</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>777 E. WISCONSIN AVENUE</street1>
+                    <city>MILWAUKEE</city>
+                    <stateOrCountry>WI</stateOrCountry>
+                    <stateOrCountryDescription>WISCONSIN</stateOrCountryDescription>
+                    <zipCode>53202</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Luis-Diego Quiroz</recipientName>
+                <recipientCRDNumber>5673101</recipientCRDNumber>
+                <associatedBDName>U.S. BANCORP INVESTMENTS, INC.</associatedBDName>
+                <associatedBDCRDNumber>17868</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>60 LIVINGSTON AVENUE, EP-MN-N2WC</street1>
+                    <city>SAINT PAUL</city>
+                    <stateOrCountry>MN</stateOrCountry>
+                    <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+                    <zipCode>55107</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Algernon Tu</recipientName>
+                <recipientCRDNumber>5771965</recipientCRDNumber>
+                <associatedBDName>U.S. BANCORP INVESTMENTS, INC.</associatedBDName>
+                <associatedBDCRDNumber>17868</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>60 LIVINGSTON AVENUE, EP-MN-N2WC</street1>
+                    <city>SAINT PAUL</city>
+                    <stateOrCountry>MN</stateOrCountry>
+                    <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+                    <zipCode>55107</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>268270270</totalOfferingAmount>
+            <totalAmountSold>255437566</totalAmountSold>
+            <totalRemaining>12832704</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>229</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>18778919</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>20120270</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>JLL Exchange TRS, LLC is required to pay approximately $20,120,270 in costs and expenses related to the offering and acquisition of the properties.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>JLLX Diversified 10, DST</issuerName>
+                <signatureName>/s/ Gregory A. Falk</signatureName>
+                <nameOfSigner>Gregory A. Falk</nameOfSigner>
+                <signatureTitle>Vice President of Signatory Trustee</signatureTitle>
+                <signatureDate>2026-04-14</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

@@ -1,0 +1,174 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001487615</cik>
+        <entityName>Nexera Energy Inc.</entityName>
+        <issuerAddress>
+            <street1>11411 - 54th Street SE</street1>
+            <city>CALGARY</city>
+            <stateOrCountry>A0</stateOrCountry>
+            <stateOrCountryDescription>ALBERTA, CANADA</stateOrCountryDescription>
+            <zipCode>T2C 5R9</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>403-262-6000</issuerPhoneNumber>
+        <jurisdictionOfInc>ALBERTA, CANADA</jurisdictionOfInc>
+        <edgarPreviousNameList>
+            <previousName>Emerald Bay Energy Inc.</previousName>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Shelby</firstName>
+                <lastName>Beattie</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11411 - 54th Street SE</street1>
+                <city>Calgary</city>
+                <stateOrCountry>A0</stateOrCountry>
+                <stateOrCountryDescription>ALBERTA, CANADA</stateOrCountryDescription>
+                <zipCode>T2C 5R9</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <middleName>L.</middleName>
+                <lastName>Rice</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11411 - 54th Street SE</street1>
+                <city>Calgary</city>
+                <stateOrCountry>A0</stateOrCountry>
+                <stateOrCountryDescription>ALBERTA, CANADA</stateOrCountryDescription>
+                <zipCode>T2C 5R9</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Kendall</firstName>
+                <lastName>Dilling</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11411 - 54th Street SE</street1>
+                <city>Calgary</city>
+                <stateOrCountry>A0</stateOrCountry>
+                <stateOrCountryDescription>ALBERTA, CANADA</stateOrCountryDescription>
+                <zipCode>T2C 5R9</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Graham</firstName>
+                <lastName>Carter</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>11411 - 54th Street SE</street1>
+                <city>Calgary</city>
+                <stateOrCountry>A0</stateOrCountry>
+                <stateOrCountryDescription>ALBERTA, CANADA</stateOrCountryDescription>
+                <zipCode>T2C 5R9</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-03-13</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isOptionToAcquireType>true</isOptionToAcquireType>
+            <isSecurityToBeAcquiredType>true</isSecurityToBeAcquiredType>
+            <isOtherType>true</isOtherType>
+            <descriptionOfOtherType>Each Unit consists of 1 common share of Company and 1 common share purchase warrant of Company. Each warrant is excercisable for 1 common share at exercise price of CDN$0.10 per share for 24 months from date of issuance, subject to an acceleration clause.</descriptionOfOtherType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>173504</totalOfferingAmount>
+            <totalAmountSold>34701</totalAmountSold>
+            <totalRemaining>138803</totalRemaining>
+            <clarificationOfResponse>The additional $138,803 may be received upon exercise of share purchase warrants sold inside or outside the U.S. The U.S. dollar amounts are based on the Bank of Canada average rate of exchange reported on March 13, 2025, which was CDN$1.4409=USD$1.00.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>1</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>In the ordinary course of business, the issuer may use some of the proceeds of the offering to pay salaries to certain of its executive officers and directors.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Nexera Energy Inc.</issuerName>
+                <signatureName>/s/ Michael Rice</signatureName>
+                <nameOfSigner>Michael Rice</nameOfSigner>
+                <signatureTitle>CFO</signatureTitle>
+                <signatureDate>2025-08-04</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

@@ -1,0 +1,326 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001341762</cik>
+        <entityName>THIRD POINT ULTRA LTD</entityName>
+        <issuerAddress>
+            <street1>c/o Walkers Corporate (BVI) Limited</street1>
+            <street2>171 Main Street, PO Box 92</street2>
+            <city>Road Town</city>
+            <stateOrCountry>D8</stateOrCountry>
+            <stateOrCountryDescription>VIRGIN ISLANDS, BRITISH</stateOrCountryDescription>
+            <zipCode>VG1110</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>1-284-494-2204</issuerPhoneNumber>
+        <jurisdictionOfInc>VIRGIN ISLANDS, BRITISH</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <previousName>Points West International Investments Limited</previousName>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>John</firstName>
+                <lastName>Banks</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Ballaclucas Cottage</street1>
+                <street2>Top Crosby Road</street2>
+                <city>Marown</city>
+                <stateOrCountry>Y8</stateOrCountry>
+                <stateOrCountryDescription>ISLE OF MAN</stateOrCountryDescription>
+                <zipCode>IM4 4HN</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ronald</firstName>
+                <middleName>J.A</middleName>
+                <lastName>DeGraaf</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Drift 14A</street1>
+                <street2>1251 CD</street2>
+                <city>Laren</city>
+                <stateOrCountry>P7</stateOrCountry>
+                <stateOrCountryDescription>NETHERLANDS</stateOrCountryDescription>
+                <zipCode>00000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>David</firstName>
+                <middleName>Clive</middleName>
+                <lastName>Litton</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Devonshire Corporate Services Limited</street1>
+                <street2>57 Howe Road</street2>
+                <city>Onchan</city>
+                <stateOrCountry>Y8</stateOrCountry>
+                <stateOrCountryDescription>ISLE OF MAN</stateOrCountryDescription>
+                <zipCode>IM3 2AY</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jana</firstName>
+                <lastName>Tsilman</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>55 Hudson Yards</street1>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>CCO of the Investment Adviser</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Richard</firstName>
+                <middleName>Mendy</middleName>
+                <lastName>Haas</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>55 Hudson Yards</street1>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10001</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>CFO of the Investment Adviser</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001341762-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>1997-05-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Union Bancaire Privee, UBP SA</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>Union Bancaire Privee, UBP SA</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Rue du Thone 96-98</street1>
+                    <street2>CP 1320</street2>
+                    <city>Geneva</city>
+                    <stateOrCountry>V8</stateOrCountry>
+                    <stateOrCountryDescription>SWITZERLAND</stateOrCountryDescription>
+                    <zipCode>00000</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Raymond James &amp; Associates, Inc.</recipientName>
+                <recipientCRDNumber>705</recipientCRDNumber>
+                <associatedBDName>Raymond James &amp; Associates, Inc.</associatedBDName>
+                <associatedBDCRDNumber>705</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>880 Carillon Parkway</street1>
+                    <city>St. Petersburg</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33716</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>UBS Financial Services Inc.</recipientName>
+                <recipientCRDNumber>8174</recipientCRDNumber>
+                <associatedBDName>UBS Financial Services Inc.</associatedBDName>
+                <associatedBDCRDNumber>8174</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1285 Avenue of the Americas</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Rockefeller Financial LLC</recipientName>
+                <recipientCRDNumber>291361</recipientCRDNumber>
+                <associatedBDName>Rockefeller Financial LLC</associatedBDName>
+                <associatedBDCRDNumber>291361</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>45 Rockefeller Plaza, Floor 5</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10111</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Citigroup Global Markets Inc.</recipientName>
+                <recipientCRDNumber>7059</recipientCRDNumber>
+                <associatedBDName>Citigroup Global Markets Inc.</associatedBDName>
+                <associatedBDCRDNumber>7059</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>153 East 53rd Street</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10022</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Morgan Stanley Smith Barney LLC</recipientName>
+                <recipientCRDNumber>149777</recipientCRDNumber>
+                <associatedBDName>Morgan Stanley Smith Barney LLC</associatedBDName>
+                <associatedBDCRDNumber>149777</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>522 Fifth Avenue</street1>
+                    <street2>13th Floor</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Merrill Lynch Pierce Fenner &amp; Smith Incorporated</recipientName>
+                <recipientCRDNumber>7691</recipientCRDNumber>
+                <associatedBDName>Merrill Lynch Pierce Fenner &amp; Smith Incorporated</associatedBDName>
+                <associatedBDCRDNumber>7691</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Bryant Park</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>5717071210</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>713</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>5200000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>The estimate of fees includes projected fees payable over the next 12 months.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>THIRD POINT ULTRA LTD</issuerName>
+                <signatureName>Jana Tsilman</signatureName>
+                <nameOfSigner>Jana Tsilman</nameOfSigner>
+                <signatureTitle>CCO of the Investment Adviser</signatureTitle>
+                <signatureDate>2026-03-16</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

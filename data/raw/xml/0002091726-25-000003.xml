@@ -1,0 +1,305 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002091726</cik>
+        <entityName>InvestX Series (OPN-U4), a Series of InvestX Master LLC</entityName>
+        <issuerAddress>
+            <street1>19 FULTON STREET</street1>
+            <street2>SUITE 300</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10038</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>212-390-9270</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>null</firstName>
+                <lastName>InvestX Master GP1 Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>19 Fulton Street</street1>
+                <street2>Suite 300</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10038</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>null</firstName>
+                <lastName>InvestX Markets LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>19 Fulton Street</street1>
+                <street2>Suite 300</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10038</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Affiliate of Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>null</firstName>
+                <lastName>Great Lakes Fund Solutions, Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>500 Park Avenue</street1>
+                <street2>Suite 114</street2>
+                <city>Lake Villa</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Administrative Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Robert</firstName>
+                <lastName>McLamore</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Great Lakes Fund Solutions, Inc.</street1>
+                <street2>500 Park Avenue, Suite 114</street2>
+                <city>Lake Villa</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60046</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Officer of the Administrative Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002091726-25-000002</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-09-26</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>25000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Brian Candler</recipientName>
+                <recipientCRDNumber>2802438</recipientCRDNumber>
+                <associatedBDName>Cabin Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>137608</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>6240 W. 135th Street</street1>
+                    <street2>Suite 214</street2>
+                    <city>Overland Park</city>
+                    <stateOrCountry>KS</stateOrCountry>
+                    <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+                    <zipCode>66223</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>WY</state>
+                    <description>WYOMING</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Logan Cox</recipientName>
+                <recipientCRDNumber>6927720</recipientCRDNumber>
+                <associatedBDName>Cabin Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>137608</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>6240 W. 135th Street</street1>
+                    <street2>Suite 214</street2>
+                    <city>Overland Park</city>
+                    <stateOrCountry>KS</stateOrCountry>
+                    <stateOrCountryDescription>KANSAS</stateOrCountryDescription>
+                    <zipCode>66223</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Marcus New</recipientName>
+                <recipientCRDNumber>7235082</recipientCRDNumber>
+                <associatedBDName>InvestX Markets LLC</associatedBDName>
+                <associatedBDCRDNumber>148248</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1055 West Hastings Street</street1>
+                    <street2>Suite 1420</street2>
+                    <city>Vancouver</city>
+                    <stateOrCountry>A1</stateOrCountry>
+                    <stateOrCountryDescription>BRITISH COLUMBIA, CANADA</stateOrCountryDescription>
+                    <zipCode>V6E 2E9</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Alejandro Levy</recipientName>
+                <recipientCRDNumber>6202422</recipientCRDNumber>
+                <associatedBDName>InvestX Markets LLC</associatedBDName>
+                <associatedBDCRDNumber>148248</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>19 Fulton Street</street1>
+                    <street2>Suite 300</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10038</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Daniel Sanders</recipientName>
+                <recipientCRDNumber>2673344</recipientCRDNumber>
+                <associatedBDName>InvestX Markets LLC</associatedBDName>
+                <associatedBDCRDNumber>148248</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>19 Fulton Street</street1>
+                    <street2>Suite 300</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10038</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList></statesOfSolicitationList>
+                <foreignSolicitation>true</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>19970000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>97</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>449725</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>The issuer may require investors brought by a registered broker-dealer to pay up to 4.5% of the investor's commitment to such broker-dealer. In addition, selling agents may receive a third of the carried interest.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>1255275</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Represents a 6.0% setup fee to the Manager.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>InvestX Series (OPN-U4), a Series of InvestX Master LLC</issuerName>
+                <signatureName>/s/ Marcus A. New</signatureName>
+                <nameOfSigner>Marcus A. New</nameOfSigner>
+                <signatureTitle>Authorized Signatory</signatureTitle>
+                <signatureDate>2025-11-03</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

@@ -1,0 +1,833 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002100640</cik>
+        <entityName>AX Essential Retail Portfolio, DST</entityName>
+        <issuerAddress>
+            <street1>9 WEST 57TH STREET</street1>
+            <street2>42ND FLOOR</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10019</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(212) 515-3200</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Delaware Statutory Trust</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Apollo RE Exchange, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Sponsor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>AX Essential Retail Portfolio Manager, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>AX III Depositor, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Depositor of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Nari</firstName>
+                <lastName>Na</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Scott</firstName>
+                <lastName>Kleinman</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>John</firstName>
+                <lastName>Zito</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Matthew</firstName>
+                <lastName>Breitfelder</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Brian</firstName>
+                <lastName>Carney</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Whitney</firstName>
+                <lastName>Chatterjee</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Heather</firstName>
+                <lastName>Glatter</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Benjamin</firstName>
+                <lastName>Israel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Martin</firstName>
+                <middleName>B.</middleName>
+                <lastName>Kelly</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>William</firstName>
+                <middleName>B.</middleName>
+                <lastName>Kuesel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Mandee</firstName>
+                <lastName>Lee</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Yael</firstName>
+                <lastName>Levy</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jessica</firstName>
+                <middleName>L.</middleName>
+                <lastName>Lomm</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Catherine</firstName>
+                <lastName>Mullarney</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Katherine</firstName>
+                <middleName>G.</middleName>
+                <lastName>Newman</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Stuart</firstName>
+                <middleName>A.</middleName>
+                <lastName>Rothstein</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Stefanie</firstName>
+                <lastName>Sundel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Shari</firstName>
+                <lastName>Vershell</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Johannes</firstName>
+                <lastName>Worsoe</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>James</firstName>
+                <lastName>Zelter</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>9 West 57th Street</street1>
+                <street2>42nd Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10019</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Officer of the Manager and Signatory Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Real Estate</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.5</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002100640-26-000003</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-11-25</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>25000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Realized Financial, Inc.</recipientName>
+                <recipientCRDNumber>22333</recipientCRDNumber>
+                <associatedBDName>Drew Reynolds</associatedBDName>
+                <associatedBDCRDNumber>6646813</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Realized Financial, Inc.</recipientName>
+                <recipientCRDNumber>22333</recipientCRDNumber>
+                <associatedBDName>Simon Brower</associatedBDName>
+                <associatedBDCRDNumber>4496781</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Realized Financial, Inc.</recipientName>
+                <recipientCRDNumber>22333</recipientCRDNumber>
+                <associatedBDName>Clay Schmidt</associatedBDName>
+                <associatedBDCRDNumber>6920482</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>Bradley Kahan</associatedBDName>
+                <associatedBDCRDNumber>6107135</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3009 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>Jamie Furlong</associatedBDName>
+                <associatedBDCRDNumber>6930080</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3009 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>FNEX Capital, LLC</recipientName>
+                <recipientCRDNumber>166316</recipientCRDNumber>
+                <associatedBDName>Victor Coronado</associatedBDName>
+                <associatedBDCRDNumber>6877533</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Indiana Square</street1>
+                    <street2>Suite 2252</street2>
+                    <city>Indianapolis</city>
+                    <stateOrCountry>IN</stateOrCountry>
+                    <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                    <zipCode>46204</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>Jason McMurtry</associatedBDName>
+                <associatedBDCRDNumber>2871788</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3009 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>Joseph Levy</associatedBDName>
+                <associatedBDCRDNumber>5391338</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3009 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Concorde Investment Services, LLC</recipientName>
+                <recipientCRDNumber>151604</recipientCRDNumber>
+                <associatedBDName>Mehdi Star</associatedBDName>
+                <associatedBDCRDNumber>7599785</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3009 Research Park Drive</street1>
+                    <street2>Suite 200</street2>
+                    <city>Ann Arbor</city>
+                    <stateOrCountry>MI</stateOrCountry>
+                    <stateOrCountryDescription>MICHIGAN</stateOrCountryDescription>
+                    <zipCode>48108</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Realized Financial, Inc.</recipientName>
+                <recipientCRDNumber>22333</recipientCRDNumber>
+                <associatedBDName>McKenna Duncan</associatedBDName>
+                <associatedBDCRDNumber>7310472</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>500 W. 13th Street</street1>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>76701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>FNEX Capital, LLC</recipientName>
+                <recipientCRDNumber>166316</recipientCRDNumber>
+                <associatedBDName>Orrin Barrow</associatedBDName>
+                <associatedBDCRDNumber>6784158</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Indiana Square</street1>
+                    <city>Indianapolis</city>
+                    <stateOrCountry>IN</stateOrCountry>
+                    <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                    <zipCode>46204</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>FNEX Capital, LLC</recipientName>
+                <recipientCRDNumber>166316</recipientCRDNumber>
+                <associatedBDName>Corey Nolen</associatedBDName>
+                <associatedBDCRDNumber>6588796</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Indiana Square</street1>
+                    <street2>Suite 2252</street2>
+                    <city>Indianapolis</city>
+                    <stateOrCountry>IN</stateOrCountry>
+                    <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                    <zipCode>46204</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Arvest Wealth Management</recipientName>
+                <recipientCRDNumber>42057</recipientCRDNumber>
+                <associatedBDName>Michael Cody Pugh</associatedBDName>
+                <associatedBDCRDNumber>5635714</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>913 W. Monroe Avenue</street1>
+                    <city>Lowell</city>
+                    <stateOrCountry>AR</stateOrCountry>
+                    <stateOrCountryDescription>ARKANSAS</stateOrCountryDescription>
+                    <zipCode>72745</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AR</state>
+                    <description>ARKANSAS</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>FNEX Capital, LLC</recipientName>
+                <recipientCRDNumber>166316</recipientCRDNumber>
+                <associatedBDName>Thomas Olsen</associatedBDName>
+                <associatedBDCRDNumber>7338381</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Indiana Square</street1>
+                    <street2>Suite 2252</street2>
+                    <city>Indianapolis</city>
+                    <stateOrCountry>IN</stateOrCountry>
+                    <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                    <zipCode>46204</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Nationwide Planning Associates Inc.</recipientName>
+                <recipientCRDNumber>31029</recipientCRDNumber>
+                <associatedBDName>Eric Bicknese</associatedBDName>
+                <associatedBDCRDNumber>2829451</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>32-16 Broadway Ave.</street1>
+                    <street2>2nd Floor</street2>
+                    <city>Fair Lawn</city>
+                    <stateOrCountry>NJ</stateOrCountry>
+                    <stateOrCountryDescription>NEW JERSEY</stateOrCountryDescription>
+                    <zipCode>07410</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Nationwide Planning Associates Inc.</recipientName>
+                <recipientCRDNumber>31029</recipientCRDNumber>
+                <associatedBDName>Lorenzo Aufiero</associatedBDName>
+                <associatedBDCRDNumber>2705500</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>32-16 Broadway Ave.</street1>
+                    <street2>2nd Floor</street2>
+                    <city>Fair Lawn</city>
+                    <stateOrCountry>NJ</stateOrCountry>
+                    <stateOrCountryDescription>NEW JERSEY</stateOrCountryDescription>
+                    <zipCode>07410</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>91520000</totalOfferingAmount>
+            <totalAmountSold>44776430</totalAmountSold>
+            <totalRemaining>46743570</totalRemaining>
+            <clarificationOfResponse>Regarding Item 11, the Issuer may accept smaller investments in the Issuer's sole discretion.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>42</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>5948000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </findersFees>
+            <clarificationOfResponse>Sales Commission include estimates of the maximum amount of Selling Commissions and Dealer Fees that may be paid.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>1097000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Item 16 is an estimate of offering and organizational expenses that may accrue to one or more Related Persons.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>AX Essential Retail Portfolio, DST</issuerName>
+                <signatureName>/s/Nari Na</signatureName>
+                <nameOfSigner>Nari Na</nameOfSigner>
+                <signatureTitle>Vice President of Manager&amp; Signatory Trustee of Issuer</signatureTitle>
+                <signatureDate>2026-03-25</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

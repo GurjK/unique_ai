@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002061595</cik>
+        <entityName>Constellation Wealth Capital Fund II LP</entityName>
+        <issuerAddress>
+            <street1>609 W. RANDOLPH STREET</street1>
+            <street2>SUITE 600</street2>
+            <city>CHICAGO</city>
+            <stateOrCountry>IL</stateOrCountry>
+            <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+            <zipCode>60661</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>312 626 6067</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002061550</cik>
+            <entityName>Constellation Wealth Capital Fund II-A LP</entityName>
+            <issuerAddress>
+                <street1>609 W. RANDOLPH STREET</street1>
+                <street2>SUITE 600</street2>
+                <city>CHICAGO</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60661</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>312 626 6067</issuerPhoneNumber>
+            <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002087165</cik>
+            <entityName>Constellation Wealth Capital Fund II (CWC) LP</entityName>
+            <issuerAddress>
+                <street1>609 W. RANDOLPH STREET</street1>
+                <street2>SUITE 600</street2>
+                <city>CHICAGO</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60661</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>312 626 6067</issuerPhoneNumber>
+            <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002088726</cik>
+            <entityName>Constellation Wealth Capital Fund II (RNF) LP</entityName>
+            <issuerAddress>
+                <street1>609 W. RANDOLPH STREET</street1>
+                <street2>SUITE 600</street2>
+                <city>CHICAGO</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60661</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>312 626 6067</issuerPhoneNumber>
+            <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Partnership</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002088728</cik>
+            <entityName>Constellation Wealth Capital Fund II Rated Notes Feeder LLC</entityName>
+            <issuerAddress>
+                <street1>609 W. RANDOLPH STREET</street1>
+                <street2>SUITE 600</street2>
+                <city>CHICAGO</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60661</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>312 626 6067</issuerPhoneNumber>
+            <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Liability Company</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Karl</firstName>
+                <middleName>Henry</middleName>
+                <lastName>Heckenberg</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>609 W. Randolph Street</street1>
+                <street2>Suite 600</street2>
+                <city>Chicago</city>
+                <stateOrCountry>IL</stateOrCountry>
+                <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                <zipCode>60661</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.1</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002061595-25-000004</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-10-10</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isDebtType>true</isDebtType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>William Blair</recipientName>
+                <recipientCRDNumber>1252</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>The William Blair Building</street1>
+                    <street2>150 North Riverside</street2>
+                    <city>Chicago</city>
+                    <stateOrCountry>IL</stateOrCountry>
+                    <stateOrCountryDescription>ILLINOIS</stateOrCountryDescription>
+                    <zipCode>60606</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Foreside Fund Services, LLC</recipientName>
+                <recipientCRDNumber>46106</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>190 Middle Street</street1>
+                    <street2>Suite 301</street2>
+                    <city>Portland</city>
+                    <stateOrCountry>ME</stateOrCountry>
+                    <stateOrCountryDescription>MAINE</stateOrCountryDescription>
+                    <zipCode>04101</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>893245000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>62</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>2502500</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Constellation Wealth Capital Fund II LP</issuerName>
+                <signatureName>/s/ Katie St. Onge</signatureName>
+                <nameOfSigner>Katie St. Onge</nameOfSigner>
+                <signatureTitle>Chief Operating Officer of the Issuer's GP</signatureTitle>
+                <signatureDate>2026-08-18</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Constellation Wealth Capital Fund II-A LP</issuerName>
+                <signatureName>/s/ Katie St. Onge</signatureName>
+                <nameOfSigner>Katie St. Onge</nameOfSigner>
+                <signatureTitle>Chief Operating Officer of the Issuer's GP</signatureTitle>
+                <signatureDate>2026-08-18</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Constellation Wealth Capital Fund II (CWC) LP</issuerName>
+                <signatureName>/s/ Katie St. Onge</signatureName>
+                <nameOfSigner>Katie St. Onge</nameOfSigner>
+                <signatureTitle>Chief Operating Officer of the Issuer's GP</signatureTitle>
+                <signatureDate>2026-08-18</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Constellation Wealth Capital Fund II (RNF) LP</issuerName>
+                <signatureName>/s/ Katie St. Onge</signatureName>
+                <nameOfSigner>Katie St. Onge</nameOfSigner>
+                <signatureTitle>Chief Operating Officer of the Issuer's GP</signatureTitle>
+                <signatureDate>2026-08-18</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>Constellation Wealth Capital Fund II Rated Notes Feeder LLC</issuerName>
+                <signatureName>/s/ Katie St. Onge</signatureName>
+                <nameOfSigner>Katie St. Onge</nameOfSigner>
+                <signatureTitle>Chief Operating Officer of the Issuer's GP</signatureTitle>
+                <signatureDate>2026-08-18</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

@@ -1,0 +1,415 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002079472</cik>
+        <entityName>BTA 22504 Big Horn LLC</entityName>
+        <issuerAddress>
+            <street1>104 SOUTH PECOS</street1>
+            <city>MIDLAND</city>
+            <stateOrCountry>TX</stateOrCountry>
+            <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+            <zipCode>79701</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(432) 682-3753</issuerPhoneNumber>
+        <jurisdictionOfInc>TEXAS</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Liability Company</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002079469</cik>
+            <entityName>BTA 22502 Pizza Snack LLC</entityName>
+            <issuerAddress>
+                <street1>104 SOUTH PECOS</street1>
+                <city>MIDLAND</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>(432) 682-3753</issuerPhoneNumber>
+            <jurisdictionOfInc>TEXAS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Liability Company</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002079468</cik>
+            <entityName>BTA 22501 Vital LLC</entityName>
+            <issuerAddress>
+                <street1>104 S. PECOS</street1>
+                <city>MIDLAND</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>(432) 682-3753</issuerPhoneNumber>
+            <jurisdictionOfInc>TEXAS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Liability Company</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+        <issuer>
+            <cik>0002079470</cik>
+            <entityName>BTA 22503 Denali LLC</entityName>
+            <issuerAddress>
+                <street1>104 SOUTH PECOS</street1>
+                <city>MIDLAND</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>(432) 682-3753</issuerPhoneNumber>
+            <jurisdictionOfInc>TEXAS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Limited Liability Company</entityType>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Carlton, Jr.</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Barry</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Spencer</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Kelly</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Barry, Jr.</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Robert, Jr.</firstName>
+                <lastName>Davenport</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Stuart</firstName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ashley</firstName>
+                <middleName>Caruth</middleName>
+                <lastName>Beal LaFevers</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Lanford</firstName>
+                <middleName>Alexander</middleName>
+                <lastName>Beal</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Hill</firstName>
+                <lastName>Davenport</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Richard &quot;Trey&quot;</firstName>
+                <lastName>Fuqua III</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Adams</firstName>
+                <lastName>Davenport</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>104 South Pecos</street1>
+                <city>Midland</city>
+                <stateOrCountry>TX</stateOrCountry>
+                <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                <zipCode>79701</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Relationships are through BTA Oil Producers, LLC, the sole Manager of the Issuers</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Oil and Gas</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>No Revenues</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-08-19</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>100000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>350000000</totalOfferingAmount>
+            <totalAmountSold>350000000</totalAmountSold>
+            <totalRemaining>0</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>102</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>17500000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Management Fee equal to 5% of amounts paid by Issuers for acquiring oil and gas leases, drilling &amp; completing wells &amp; related activities, payable monthly as costs are occurred.  The fees are payable directly to the Manager of the Issuers.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>BTA 22504 Big Horn LLC</issuerName>
+                <signatureName>/s/ Trevor K. Freeman</signatureName>
+                <nameOfSigner>Trevor K. Freeman</nameOfSigner>
+                <signatureTitle>Attorney-in-Fact</signatureTitle>
+                <signatureDate>2025-09-02</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>BTA 22502 Pizza Snack LLC</issuerName>
+                <signatureName>/s/ Trevor K. Freeman</signatureName>
+                <nameOfSigner>Trevor K. Freeman</nameOfSigner>
+                <signatureTitle>Attorney-in-Fact</signatureTitle>
+                <signatureDate>2025-09-02</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>BTA 22501 Vital LLC</issuerName>
+                <signatureName>/s/ Trevor K. Freeman</signatureName>
+                <nameOfSigner>Trevor K. Freeman</nameOfSigner>
+                <signatureTitle>Attorney-in-Fact</signatureTitle>
+                <signatureDate>2025-09-02</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>BTA 22503 Denali LLC</issuerName>
+                <signatureName>/s/ Trevor K. Freeman</signatureName>
+                <nameOfSigner>Trevor K. Freeman</nameOfSigner>
+                <signatureTitle>Attorney-in-Fact</signatureTitle>
+                <signatureDate>2025-09-02</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>
