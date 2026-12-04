@@ -25,7 +25,7 @@ This file explains the main choices I made while building the dataset and classi
 ## Part 4 estimates
 
 - I kept the reviewed 30-person file separate from the generated pipeline outputs so a pipeline run would not overwrite the research and assumptions. The wealth bands are estimates, not verified net worth, and the confidence field reflects the uncertainty.
-- I did not treat a company's offering, assets, or transaction activity as proof of a person's wealth or liquidity. Where the available sources did not support a liquidity timing estimate, the file leaves it as `NA` rather than assigning a date. I could have in hindsight used the offerings as an estimate to get a better sense of the person's wealth however this was something that I treated as a plus if I had time to get to it. 
+- I did not treat a company's offering, assets, or transaction activity as proof of a person's wealth or liquidity. Where the available sources did not support a liquidity timing estimate, the file leaves it as `Cannot Tell` rather than assigning a date. I could have in hindsight used the offerings as an estimate to get a better sense of the person's wealth however this was something that I treated as a plus if I had time to get to it. 
 
 ## Use of AI
 

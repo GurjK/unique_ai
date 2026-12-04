@@ -58,7 +58,7 @@ For the triangulation of three different sources, we use SEC Form D as the base 
 | NY records with an NYC business match | 29 |
 | NY records with an NYC entity match | 29 |
 
-While these sources do not give us exactly who is behind each issuer directly, they do help us to gain a more wholistic understanding of the company and how it is run. From here, we would be able to use more state registries and SEC forms to determine who is behind alot of these companies. In addition, due to time contraints these were two of the easier API calls that could be made since building the pipeline where the code retrieves the data was part of the task.
+To further clarify, 29 entity matches come through matched people’s organizations, not direct issuer-name matches. While these sources do not give us exactly who is behind each issuer directly, they do help us to gain a more complete understanding of the company and how it is run. From here, we would be able to use more state registries and SEC forms to determine who is behind a lot of these companies. In addition, due to time constraints these were two of the easier API calls that could be made since building the pipeline where the code retrieves the data was part of the task.
 
 ### Part 3: Separate operating companies from vehicles
 
@@ -107,6 +107,8 @@ Due to time constraints, many possible errors may exist:
 - Similarly, due to time constraints, we could not confirm whether the NYC Open Data joins or API calls were accurate, so everything returned by the API is assumed to be correct.
 - Refresh logic may break the code because time was limited and not every scenario was tested.
 - Due to my limited knowledge of company classification before this case study, the rules-based logic may not be ideal and could be improved. I was learning as the case went on, but I did not have time to improve the initial rules.
+- Refreshing raw SEC data can leave old cleaned data in use; the SEC index schema also rejects dates after November 30, 2026. NYC downloads have no explicit 429 retry. The default cached run works, but live refreshes were not tested.
+- Evaluation reads predictions saved in the label CSV rather than recalculating metrics from current classifier predictions. If rules or the sample change, metrics can become stale. The current stratified metrics also should not be presented as population-wide estimates.
 
 
 ### Can the Dataset Be Created?
