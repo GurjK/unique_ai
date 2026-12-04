@@ -8,11 +8,12 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "asyncio>=4.0.0",
     "dtale>=3.22.0",
     "edgartools>=6.5.0",
     "httpx>=0.29.0",
     "ipykernel>=7.4.0",
+    "lxml>=6.2.1",
+    "nest-asyncio>=1.6.0",
     "patito>=0.8.6",
     "pip>=26.3",
     "polars>=2.2.0",
